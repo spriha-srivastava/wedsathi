@@ -628,6 +628,16 @@ a {
     transform: translateY(0);
 }
 
+/* FAQ Section */
+.faq-section {
+    background-color: var(--soft-tint);
+}
+
+.faq-accordion .accordion-button {
+    color: var(--primary);
+    background-color: #fff;
+}
+
 /* Contact & Shared Utilities */
 .text-pink {
     color: var(--pink) !important;

@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FAQ | WedSathi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Marcellus&display=swap"
+        rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/responsive.css" rel="stylesheet">
+    <style>
+        .faq-accordion .accordion-button:not(.collapsed) {
+            background-color: var(--soft);
+            color: var(--secondary);
+            box-shadow: none;
+        }
+
+        .faq-accordion .accordion-button:focus {
+            border-color: rgba(196, 61, 104, 0.35);
+            box-shadow: 0 0 0 0.2rem rgba(196, 61, 104, 0.16);
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header sticky-top">
+        <!-- Div 1: Top Utility Bar -->
+        <div class="topbar py-2">
+            <div class="container px-3 px-lg-4">
+                <div class="d-flex justify-content-between align-items-center gap-2">
+                    <div class="d-flex align-items-center gap-2 gap-md-3 gap-lg-4">
+                        <span class="topbar-tagline d-none d-md-inline">India’s Favourite Wedding Planning
+                            Platform</span>
+                        <div class="dropdown custom-dropdown-style">
+                            <button
+                                class="btn btn-light btn-sm city-dropdown-btn d-flex justify-content-between align-items-center"
+                                type="button" id="cityDropdownBtn" data-bs-toggle="dropdown" aria-expanded="false"
+                                aria-label="Select City">
+                                <span id="selectedCity" class="text-truncate">All Cities</span>
+                                <i class="bi bi-caret-down-fill ms-2"></i>
+                            </button>
+                            <ul class="dropdown-menu city-dropdown-menu shadow-sm" aria-labelledby="cityDropdownBtn">
+                                <li><a class="dropdown-item city-option active" href="#" data-city="All Cities">All
+                                        Cities</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Bihar">Bihar</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Delhi NCR">Delhi NCR</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Mumbai">Mumbai</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Bangalore">Bangalore</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Hyderabad">Hyderabad</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Chennai">Chennai</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Pune">Pune</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Kolkata">Kolkata</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Jaipur">Jaipur</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Udaipur">Udaipur</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Goa">Goa</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Chandigarh">Chandigarh</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Ahmedabad">Ahmedabad</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Lucknow">Lucknow</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center gap-3 gap-md-4 topbar-actions small">
+                        <a href="#" class="d-inline-flex align-items-center gap-1 gap-sm-2" aria-label="Write A Review">
+                            <i class="bi bi-pencil-square"></i>
+                            <span class="d-none d-sm-inline">Write A Review</span>
+                        </a>
+                        <a href="#" class="d-inline-flex align-items-center gap-1 gap-sm-2" aria-label="Download App">
+                            <i class="bi bi-phone"></i>
+                            <span class="d-none d-sm-inline">Download App</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MAIN SECTION -->
+
+
+
+        <div class="main-navbar">
+            <nav class="navbar navbar-expand-lg navbar-dark py-2" aria-label="Main navigation">
+                <div class="container px-3 px-lg-4">
+                    <a class="navbar-brand d-flex align-items-center gap-2 fw-bold me-lg-4" href="index.html">
+                        <svg class="brand-logo" width="32" height="24" viewBox="0 0 40 28" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path
+                                d="M12.5 3C7.8 3 4 6.7 4 11.3C4 18.2 13.4 23.8 20 26C26.6 23.8 36 18.2 36 11.3C36 6.7 32.2 3 27.5 3C24.5 3 21.9 4.5 20 6.9C18.1 4.5 15.5 3 12.5 3Z"
+                                stroke="white" stroke-width="2.4" stroke-linejoin="round" />
+                            <path d="M13 10.5C15.5 8 18.5 10.5 20 14C21.5 10.5 24.5 8 27 10.5" stroke="white"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span>WedSathi</span>
+                    </a>
+
+
+
+                    <div class="collapse navbar-collapse order-lg-2" id="menu">
+                        <ul class="navbar-nav mx-auto gap-lg-2 gap-xl-3 py-2 py-lg-0">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                            <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+                            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                            <li class="nav-item"><a class="nav-link active" aria-current="page" href="faq.html">FAQ</a>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="d-flex align-items-center gap-2 order-lg-3">
+                        <a href="contact.html" class="btn nav-login-btn rounded-pill px-3 px-sm-4 fw-semibold">Plan my
+                            wedding</a>
+                        <button class="navbar-toggler border-0 ms-1" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
+                            aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="banner text-center text-white py-5">
+            <div class="container px-3 px-lg-4 py-3 py-md-4">
+                <h1 class="display-5 fw-normal mb-2">Frequently asked questions</h1>
+                <p class="lead mb-0 opacity-90">Planning, services, bookings, pricing and support</p>
+            </div>
+        </section>
+
+        <!-- FAQ Accordion Section -->
+        <section class="py-5 faq-section">
+            <div class="container px-3 px-lg-4">
+                <div class="text-center mx-auto section-header mb-4 mb-lg-5">
+                    <h3 class="display-6 fw-normal mt-2 mb-2 section-heading">Answers</h3>
+                    <p class="text-muted mb-0">Find answers to the most common questions couples and families have while
+                        planning their wedding with WedSathi.</p>
+                </div>
+
+                <div class="row justify-content-center">
+                    <div class="col-lg-9">
+                        <div class="accordion faq-accordion d-grid gap-3" id="faq">
+                            <div class="accordion-item border-0 rounded-4 shadow-sm overflow-hidden">
+                                <h3 class="accordion-header" id="heading0">
+                                    <button class="accordion-button fw-semibold py-3 px-4" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#q0" aria-expanded="true"
+                                        aria-controls="q0">
+                                        When should we start planning?
+                                    </button>
+                                </h3>
+                                <div id="q0" class="accordion-collapse collapse show" data-bs-parent="#faq">
+                                    <div class="accordion-body text-muted px-4 pb-4 pt-1">
+                                        Ideally 8 to 12 months ahead, and even earlier for popular muhurat dates so you
+                                        get first pick of venues, photographers, and makeup artists.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item border-0 rounded-4 shadow-sm overflow-hidden">
+                                <h3 class="accordion-header" id="heading1">
+                                    <button class="accordion-button collapsed fw-semibold py-3 px-4" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#q1" aria-expanded="false"
+                                        aria-controls="q1">
+                                        Which services can you arrange?
+                                    </button>
+                                </h3>
+                                <div id="q1" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                    <div class="accordion-body text-muted px-4 pb-4 pt-1">
+                                        Venues, photography &amp; videography, décor, bridal makeup, mehndi artists,
+                                        catering, bridal &amp; groom wear, invitations, entertainment, and day
+                                        coordination.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item border-0 rounded-4 shadow-sm overflow-hidden">
+                                <h3 class="accordion-header" id="heading2">
+                                    <button class="accordion-button collapsed fw-semibold py-3 px-4" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#q2" aria-expanded="false"
+                                        aria-controls="q2">
+                                        How do I book?
+                                    </button>
+                                </h3>
+                                <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                    <div class="accordion-body text-muted px-4 pb-4 pt-1">
+                                        Send an enquiry through our Contact page. A planner confirms your needs, shares
+                                        curated vendor options, and provides written quotes before any booking.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item border-0 rounded-4 shadow-sm overflow-hidden">
+                                <h3 class="accordion-header" id="heading3">
+                                    <button class="accordion-button collapsed fw-semibold py-3 px-4" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#q3" aria-expanded="false"
+                                        aria-controls="q3">
+                                        How is pricing decided?
+                                    </button>
+                                </h3>
+                                <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                    <div class="accordion-body text-muted px-4 pb-4 pt-1">
+                                        Pricing depends on your city, wedding dates, guest count, and selected
+                                        services. You review and approve every quote transparently before booking.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item border-0 rounded-4 shadow-sm overflow-hidden">
+                                <h3 class="accordion-header" id="heading4">
+                                    <button class="accordion-button collapsed fw-semibold py-3 px-4" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#q4" aria-expanded="false"
+                                        aria-controls="q4">
+                                        Can I cancel or change a booking?
+                                    </button>
+                                </h3>
+                                <div id="q4" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                    <div class="accordion-body text-muted px-4 pb-4 pt-1">
+                                        Rescheduling and cancellation terms vary by vendor and are clearly written into
+                                        each quote before you confirm.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item border-0 rounded-4 shadow-sm overflow-hidden">
+                                <h3 class="accordion-header" id="heading5">
+                                    <button class="accordion-button collapsed fw-semibold py-3 px-4" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#q5" aria-expanded="false"
+                                        aria-controls="q5">
+                                        How do I get support?
+                                    </button>
+                                </h3>
+                                <div id="q5" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                    <div class="accordion-body text-muted px-4 pb-4 pt-1">
+                                        Use the <a href="contact.html" class="fw-semibold text-decoration-none">Contact
+                                            page</a>, email us at <a href="mailto:hello@wedsathi.example"
+                                            class="fw-semibold text-decoration-none">hello@wedsathi.example</a>, or call
+                                        us Monday to Saturday from 10 am to 7 pm.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="row g-4 mt-4 pt-2">
+                    <div class="col-md-4">
+                        <div class="card border-0 rounded-4 shadow-sm h-100 p-4 text-center lift">
+                            <div
+                                class="about-icon-circle rounded-circle d-inline-flex align-items-center justify-content-center mx-auto mb-3">
+                                <i class="bi bi-calendar2-week"></i>
+                            </div>
+                            <h3 class="h5 mb-2">Timeline Guidance</h3>
+                            <p class="small text-muted mb-0">Step-by-step planning milestones for roka, haldi, sangeet,
+                                and wedding day.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 rounded-4 shadow-sm h-100 p-4 text-center lift">
+                            <div
+                                class="about-icon-circle rounded-circle d-inline-flex align-items-center justify-content-center mx-auto mb-3">
+                                <i class="bi bi-file-earmark-text"></i>
+                            </div>
+                            <h3 class="h5 mb-2">Transparent Quotes</h3>
+                            <p class="small text-muted mb-0">Clear deliverables and pricing terms reviewed with you
+                                prior to any commitment.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 rounded-4 shadow-sm h-100 p-4 text-center lift">
+                            <div
+                                class="about-icon-circle rounded-circle d-inline-flex align-items-center justify-content-center mx-auto mb-3">
+                                <i class="bi bi-headset"></i>
+                            </div>
+                            <h3 class="h5 mb-2">Dedicated Support</h3>
+                            <p class="small text-muted mb-0">Reach a real planner via phone, email, or our quick enquiry
+                                form anytime.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="py-5 about-cta-section">
+            <div class="container px-3 px-lg-4">
+                <div class="about-cta-banner rounded-4 p-4 p-md-5 text-white text-center shadow-lg">
+                    <span class="cta-pill badge rounded-pill px-3 py-2 mb-3 text-uppercase fw-semibold">Need More
+                        Help?</span>
+                    <h2 class="display-6 fw-normal mb-3">Tell us your date. We’ll help with the rest.</h2>
+                    <p class="lead col-md-10 col-lg-8 col-xl-7 mx-auto mb-4 text-white text-opacity-75">Share your city,
+                        budget, and guest count—our planning team will recommend the right services for your
+                        celebration.</p>
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                        <a class="btn btn-cta-light rounded-pill px-4 py-2 fw-semibold" href="contact.html">Send an
+                            enquiry</a>
+                        <a class="btn btn-outline-light rounded-pill px-4 py-2 fw-semibold"
+                            href="about.html#services-section">Explore Services</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+    <!-- END MAIN SECTION -->
+
+    <footer class="py-5 site-footer">
+        <div class="container px-3 px-lg-4">
+            <div class="row g-4 pb-4 border-bottom border-light border-opacity-25">
+                <div class="col-md-6">
+                    <a class="d-inline-flex align-items-center gap-2 text-white text-decoration-none fw-bold fs-4"
+                        href="index.html">
+                        <svg class="brand-logo" width="32" height="24" viewBox="0 0 40 28" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path
+                                d="M12.5 3C7.8 3 4 6.7 4 11.3C4 18.2 13.4 23.8 20 26C26.6 23.8 36 18.2 36 11.3C36 6.7 32.2 3 27.5 3C24.5 3 21.9 4.5 20 6.9C18.1 4.5 15.5 3 12.5 3Z"
+                                stroke="white" stroke-width="2.4" stroke-linejoin="round" />
+                            <path d="M13 10.5C15.5 8 18.5 10.5 20 14C21.5 10.5 24.5 8 27 10.5" stroke="white"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span>WedSathi</span>
+                    </a>
+                    <p class="mt-2 mb-0 opacity-75">Venues, vendors and planning help in one place.</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h5 class="h6 text-uppercase fw-bold mb-3">Explore</h5>
+                    <ul class="list-unstyled d-grid gap-2 mb-0">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h5 class="h6 text-uppercase fw-bold mb-3">Reach us</h5>
+                    <p class="mb-0 opacity-75">hello@wedsathi.example<br>+91 00000 00000</p>
+                </div>
+            </div>
+            <p class="small mb-0 pt-3 opacity-75">© 2026 WedSathi</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
