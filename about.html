@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About WedSathi | Your Wedding Companion</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Marcellus&display=swap"
+        rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/responsive.css" rel="stylesheet">
+</head>
+
+<body>
+    <header class="site-header sticky-top">
+        <div class="topbar py-2">
+            <div class="container px-3 px-lg-4">
+                <div class="d-flex justify-content-between align-items-center gap-2">
+                    <div class="d-flex align-items-center gap-2 gap-md-3 gap-lg-4">
+                        <span class="topbar-tagline d-none d-md-inline">India’s Favourite Wedding Planning
+                            Platform</span>
+                        <div class="dropdown custom-dropdown-style">
+                            <button
+                                class="btn btn-light btn-sm city-dropdown-btn d-flex justify-content-between align-items-center"
+                                type="button" id="cityDropdownBtn" data-bs-toggle="dropdown" aria-expanded="false"
+                                aria-label="Select City">
+                                <span id="selectedCity" class="text-truncate">All Cities</span>
+                                <i class="bi bi-caret-down-fill ms-2"></i>
+                            </button>
+                            <ul class="dropdown-menu city-dropdown-menu shadow-sm" aria-labelledby="cityDropdownBtn">
+                                <li><a class="dropdown-item city-option active" href="#" data-city="All Cities">All
+                                        Cities</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Bihar">Bihar</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Delhi NCR">Delhi NCR</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Mumbai">Mumbai</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Bangalore">Bangalore</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Hyderabad">Hyderabad</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Chennai">Chennai</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Pune">Pune</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Kolkata">Kolkata</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Jaipur">Jaipur</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Udaipur">Udaipur</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Goa">Goa</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Chandigarh">Chandigarh</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Ahmedabad">Ahmedabad</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Lucknow">Lucknow</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center gap-3 gap-md-4 topbar-actions small">
+                        <a href="#" class="d-inline-flex align-items-center gap-1 gap-sm-2" aria-label="Write A Review">
+                            <i class="bi bi-pencil-square"></i>
+                            <span class="d-none d-sm-inline">Write A Review</span>
+                        </a>
+                        <a href="#" class="d-inline-flex align-items-center gap-1 gap-sm-2" aria-label="Download App">
+                            <i class="bi bi-phone"></i>
+                            <span class="d-none d-sm-inline">Download App</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-navbar">
+            <nav class="navbar navbar-expand-lg navbar-dark py-2" aria-label="Main navigation">
+                <div class="container px-3 px-lg-4">
+                    <a class="navbar-brand d-flex align-items-center gap-2 fw-bold me-lg-4" href="index.html">
+                        <svg class="brand-logo" width="32" height="24" viewBox="0 0 40 28" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path
+                                d="M12.5 3C7.8 3 4 6.7 4 11.3C4 18.2 13.4 23.8 20 26C26.6 23.8 36 18.2 36 11.3C36 6.7 32.2 3 27.5 3C24.5 3 21.9 4.5 20 6.9C18.1 4.5 15.5 3 12.5 3Z"
+                                stroke="white" stroke-width="2.4" stroke-linejoin="round" />
+                            <path d="M13 10.5C15.5 8 18.5 10.5 20 14C21.5 10.5 24.5 8 27 10.5" stroke="white"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span>WedSathi</span>
+                    </a>
+
+                    <div class="d-flex align-items-center gap-2 order-lg-3">
+                        <a href="contact.html" class="btn nav-login-btn rounded-pill px-3 px-sm-4 fw-semibold">Plan my
+                            wedding</a>
+                        <button class="navbar-toggler border-0 ms-1" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
+                            aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    </div>
+
+                    <div class="collapse navbar-collapse order-lg-2" id="menu">
+                        <ul class="navbar-nav mx-auto gap-lg-2 gap-xl-3 py-2 py-lg-0">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link active" aria-current="page"
+                                    href="about.html">About</a></li>
+                            <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+                            <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="about-banner text-white text-center py-5">
+            <div class="container">
+                <h1 class="display-5 fw-normal mb-2">About WedSathi</h1>
+                <p class="lead mb-0 opacity-90">Your companion from the first call to the vidaai</p>
+            </div>
+        </section>
+
+        <section class="py-5 about-who-section">
+            <div class="container px-3 px-lg-4 py-md-2">
+                <h2 class="display-6 text-center mb-4 mb-lg-5">Who we are</h2>
+
+                <div class="row g-4 g-lg-5 align-items-center">
+                    <div class="col-lg-6">
+                        <div class="about-media ratio ratio-4x3 rounded-4 overflow-hidden shadow">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj6vGG_aIRdI5ZEgWbn9Y9F7fBLYmFvpT31IKqq9DwSLRdCWwQ3I6On1-C&s=10"
+                                alt="WedSathi wedding companion" class="w-100 h-100 object-fit-cover">
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <h3 class="h2 fw-semibold mb-3 about-subtitle">Sathi means companion.</h3>
+                        <p class="text-muted mb-2">WedSathi helps couples and families discover the best wedding vendors
+                            for their special day. From photography and makeup to venues, catering and decoration, find
+                            everything in one place. Compare quotes, connect with trusted professionals and manage every
+                            wedding function with ease. Make your wedding planning simple, stress-free and joyful.</p>
+
+                        <div class="row g-3 mb-4">
+                            <div class="col-sm-6">
+                                <div class="p-3 rounded-3 about-mini-card h-100">
+                                    <div class="d-flex align-items-center gap-2 mb-1 fw-semibold">
+                                        <i class="bi bi-patch-check-fill"></i>
+                                        <span>Verified Vendors</span>
+                                    </div>
+                                    <p class="small text-muted mb-0">Handpicked venues, photographers, decorators, and
+                                        makeup artists.</p>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="p-3 rounded-3 about-mini-card h-100">
+                                    <div class="d-flex align-items-center gap-2 mb-1 fw-semibold">
+                                        <i class="bi bi-calendar2-heart-fill"></i>
+                                        <span>Calm Timelines</span>
+                                    </div>
+                                    <p class="small text-muted mb-0">Clear checklists from roka and sangeet to the
+                                        pheras and reception.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="d-flex flex-wrap gap-3">
+                            <a href="contact.html" class="btn btn-pink rounded-pill px-4 py-2 fw-semibold">Talk to a
+                                Planner</a>
+                            <a href="testimonials.html"
+                                class="btn btn-outline-deep rounded-pill px-4 py-2 fw-semibold">Read Couple Stories</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 meet-section">
+            <div class="container px-3 px-lg-4">
+                <div class="text-center mx-auto meet-header mb-4 mb-lg-5">
+                    <span class="meet-eyebrow text-uppercase fw-bold large">Why Families Trust Us</span>
+                    <h2 class="h2 fw-normal mt-1 mb-2">Built for Indian Weddings</h2>
+                    <p class="text-muted mb-0">Every celebration deserves thoughtful planning, trusted choices and
+                        beautiful moments that last a lifetime.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm rounded-4 h-100 p-4 about-pillar-card">
+                            <div
+                                class="about-icon-circle rounded-circle d-inline-flex align-items-center justify-content-center mb-3">
+                                <i class="bi bi-search-heart"></i>
+                            </div>
+                            <h3 class="h5 mb-2">Curated Discovery</h3>
+                            <p class="text-muted small mb-0">Shortlist trusted venues and vendors filtered by your city,
+                                budget, and wedding style.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm rounded-4 h-100 p-4 about-pillar-card">
+                            <div
+                                class="about-icon-circle rounded-circle d-inline-flex align-items-center justify-content-center mb-3">
+                                <i class="bi bi-clipboard2-check"></i>
+                            </div>
+                            <h3 class="h5 mb-2">Clear Quote Comparison</h3>
+                            <p class="text-muted small mb-0">Review deliverables and pricing transparently so families
+                                can decide with confidence.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm rounded-4 h-100 p-4 about-pillar-card">
+                            <div
+                                class="about-icon-circle rounded-circle d-inline-flex align-items-center justify-content-center mb-3">
+                                <i class="bi bi-people-fill"></i>
+                            </div>
+                            <h3 class="h5 mb-2">Guided Support</h3>
+                            <p class="text-muted small mb-0">Stay aligned across haldi, mehendi, sangeet, and wedding
+                                day with dedicated planner support.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section id="about-platform" class="py-5 about-platform-section">
+            <div class="container px-3 px-lg-4 py-lg-3">
+                <div class="row g-4 g-lg-5 align-items-center">
+                    <div class="col-lg-6 order-lg-2 reveal-on-scroll">
+                        <div class="about-platform-media position-relative">
+                            <div class="ratio ratio-4x3 rounded-4 overflow-hidden shadow-lg">
+                                <img src="https://image.wedmegood.com/resized/1900X/uploads/city_bg_image/1/north.jpg"
+                                    alt="Grand Indian wedding celebration planned with WedSathi"
+                                    class="img-fluid w-100 h-100 object-fit-cover" loading="lazy">
+                            </div>
+                            <div
+                                class="about-platform-badge shadow rounded-4 px-3 py-2 d-inline-flex align-items-center gap-2">
+                                <span
+                                    class="badge-dot rounded-circle d-inline-flex align-items-center justify-content-center">
+                                    <i class="bi bi-stars"></i>
+                                </span>
+                                <div>
+                                    <div class="fw-bold small mb-0">One-Stop Platform</div>
+                                    <div class="text-muted x-small">9+ Wedding Service Categories</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 order-lg-1 reveal-on-scroll">
+                        <span class="section-eyebrow text-uppercase fw-bold small">All-In-One Wedding Platform</span>
+                        <h2 class="display-6 fw-normal mt-2 mb-3 section-heading">Everything for Your Dream Wedding, in
+                            One Place</h2>
+                        <p class="lead text-muted mb-3">WedSathi is a one-stop wedding planning platform where couples
+                            and families can discover, compare, and connect with trusted wedding service providers
+                            across India.</p>
+                        <p class="text-muted mb-4">Whether you are searching for a heritage palace venue, a candid
+                            photographer, bridal mehndi artists, or gourmet wedding caterers, WedSathi brings every
+                            vendor together so planning feels effortless, transparent, and joyful.</p>
+
+                        <div class="row g-3 mb-4">
+                            <div class="col-6 col-sm-4">
+                                <div class="stat-pill rounded-3 p-3 text-center h-100">
+                                    <div class="h4 fw-bold mb-0 stat-value">14+</div>
+                                    <div class="small text-muted">Wedding Cities</div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-sm-4">
+                                <div class="stat-pill rounded-3 p-3 text-center h-100">
+                                    <div class="h4 fw-bold mb-0 stat-value">9+</div>
+                                    <div class="small text-muted">Service Categories</div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-sm-4">
+                                <div class="stat-pill rounded-3 p-3 text-center h-100">
+                                    <div class="h4 fw-bold mb-0 stat-value">100%</div>
+                                    <div class="small text-muted">Easy Comparison</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="d-flex flex-wrap gap-3">
+                            <a href="#services-section"
+                                class="btn btn-secondary-theme rounded-pill px-4 py-2 fw-semibold">
+                                Explore Services <i class="bi bi-arrow-right ms-1"></i>
+                            </a>
+                            <a href="contact.html" class="btn btn-primary-outline rounded-pill px-4 py-2 fw-semibold">
+                                Connect With Vendors
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="services-section" class="py-5 services-section">
+            <div class="container px-3 px-lg-4 py-lg-3">
+                <div class="text-center mx-auto section-header mb-4 mb-lg-5 reveal-on-scroll">
+                    <span class="section-eyebrow text-uppercase fw-bold large">Curated Categories</span>
+                    <h2 class="display-6 fw-normal mt-2 mb-2 section-heading">Our Wedding Services</h2>
+                    <p class="text-muted mb-0">Discover trusted wedding professionals for every celebration, from
+                        pre-wedding rituals to the grand wedding day.</p>
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6 col-lg-4 reveal-on-scroll">
+                        <article class="card service-card border-0 rounded-4 shadow-sm h-100 overflow-hidden">
+                            <div class="service-card-media ratio ratio-16x9 overflow-hidden">
+                                <img src="images/service-venues.jpg" alt="Royal Wedding Venues"
+                                    class="img-fluid w-100 h-100 object-fit-cover" loading="lazy">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <h3 class="h5 mb-2">Wedding Venues</h3>
+                                <p class="text-muted small mb-4 flex-grow-1">Choose from heritage palaces, luxury
+                                    banquet halls, resort lawns, and intimate destination wedding venues.</p>
+                                <a href="contact.html?subject=Wedding%20Venues"
+                                    class="btn btn-service-explore rounded-pill px-4 align-self-start fw-semibold">
+                                    Explore <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 reveal-on-scroll">
+                        <article class="card service-card border-0 rounded-4 shadow-sm h-100 overflow-hidden">
+                            <div class="service-card-media ratio ratio-16x9 overflow-hidden">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7K9W8846N6AZsCA5HozA3vkJ-V_mrlG1oNbKX2BSfNw&s=10"
+                                    alt="Wedding Photography and Videography"
+                                    class="img-fluid w-100 h-100 object-fit-cover" loading="lazy">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <h3 class="h5 mb-2">Wedding Photography &amp; Videography</h3>
+                                <p class="text-muted small mb-4 flex-grow-1">Capture timeless candid emotions,
+                                    pre-wedding
+                                    stories, and cinematic wedding films with experienced photography teams.</p>
+                                <a href="contact.html?subject=Wedding%20Photography%20%26%20Videography"
+                                    class="btn btn-service-explore rounded-pill px-4 align-self-start fw-semibold">
+                                    Explore <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+
+                    <div class="col-md-6 col-lg-4 reveal-on-scroll">
+                        <article class="card service-card border-0 rounded-4 shadow-sm h-100 overflow-hidden">
+                            <div class="service-card-media ratio ratio-16x9 overflow-hidden">
+                                <img src="https://i.pinimg.com/736x/ad/0f/93/ad0f936e205886cd7a0e88688f39bddb.jpg"
+                                    alt="Bridal Makeup Artists" class="img-fluid w-100 h-100 object-fit-cover"
+                                    loading="lazy">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <h3 class="h5 mb-2">Bridal Makeup Artists</h3>
+                                <p class="text-muted small mb-4 flex-grow-1">Discover HD, airbrush, and traditional
+                                    bridal makeup artists who craft luminous looks for every ceremony.</p>
+                                <a href="contact.html?subject=Bridal%20Makeup%20Artists"
+                                    class="btn btn-service-explore rounded-pill px-4 align-self-start fw-semibold">
+                                    Explore <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+
+                    <div class="col-md-6 col-lg-4 reveal-on-scroll">
+                        <article class="card service-card border-0 rounded-4 shadow-sm h-100 overflow-hidden">
+                            <div class="service-card-media ratio ratio-16x9 overflow-hidden">
+                                <img src="https://i.pinimg.com/736x/88/2e/19/882e19c0822fa0909bfcc6c691273e97.jpg"
+                                    alt="Bridal Mehndi Artists" class="img-fluid w-100 h-100 object-fit-cover"
+                                    loading="lazy">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <h3 class="h5 mb-2">Mehndi Artists</h3>
+                                <p class="text-muted small mb-4 flex-grow-1">Book talented henna specialists known for
+                                    intricate Rajasthani, bridal portrait, and contemporary mehndi artistry.</p>
+                                <a href="contact.html?subject=Mehndi%20Artists"
+                                    class="btn btn-service-explore rounded-pill px-4 align-self-start fw-semibold">
+                                    Explore <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+
+                    <div class="col-md-6 col-lg-4 reveal-on-scroll">
+                        <article class="card service-card border-0 rounded-4 shadow-sm h-100 overflow-hidden">
+                            <div class="service-card-media ratio ratio-16x9 overflow-hidden">
+                                <img src="images/service-catering.jpg" alt="Wedding Catering and Food Services"
+                                    class="img-fluid w-100 h-100 object-fit-cover" loading="lazy">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <h3 class="h5 mb-2">Catering &amp; Food Services</h3>
+                                <p class="text-muted small mb-4 flex-grow-1">Delight your guests with regional Indian
+                                    feasts, live chaat counters, mithai bars, and curated multi-cuisine menus.</p>
+                                <a href="contact.html?subject=Catering%20%26%20Food%20Services"
+                                    class="btn btn-service-explore rounded-pill px-4 align-self-start fw-semibold">
+                                    Explore <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+
+                    <div class="col-md-6 col-lg-4 reveal-on-scroll">
+                        <article class="card service-card border-0 rounded-4 shadow-sm h-100 overflow-hidden">
+                            <div class="service-card-media ratio ratio-16x9 overflow-hidden">
+                                <img src="https://i.pinimg.com/1200x/d4/9e/ae/d49eaec1fd128542eb69857c51a214d0.jpg"
+                                    alt="Wedding Mandap and Floral Decoration"
+                                    class="img-fluid w-100 h-100 object-fit-cover" loading="lazy">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <h3 class="h5 mb-2">Wedding Decoration</h3>
+                                <p class="text-muted small mb-4 flex-grow-1">Transform mandaps, stages, and haldi
+                                    corners
+                                    with fresh floral installations, drapes, and ambient lighting.</p>
+                                <a href="contact.html?subject=Wedding%20Decoration"
+                                    class="btn btn-service-explore rounded-pill px-4 align-self-start fw-semibold">
+                                    Explore <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+
+                    <div class="col-md-6 col-lg-4 reveal-on-scroll">
+                        <article class="card service-card border-0 rounded-4 shadow-sm h-100 overflow-hidden">
+                            <div class="service-card-media ratio ratio-16x9 overflow-hidden">
+                                <img src="https://i.pinimg.com/736x/96/38/94/9638948e50ba28ee9d2f6921f29a73d6.jpg"
+                                    alt="Bridal Lehenga and Groom Sherwani Wear"
+                                    class="img-fluid w-100 h-100 object-fit-cover" loading="lazy">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <h3 class="h5 mb-2">Bridal &amp; Groom Wear</h3>
+                                <p class="text-muted small mb-4 flex-grow-1">Find designer lehengas, heirloom sarees,
+                                    embroidered sherwanis, and coordinated outfits for every occasion.</p>
+                                <a href="contact.html?subject=Bridal%20%26%20Groom%20Wear"
+                                    class="btn btn-service-explore rounded-pill px-4 align-self-start fw-semibold">
+                                    Explore <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 reveal-on-scroll">
+                        <article class="card service-card border-0 rounded-4 shadow-sm h-100 overflow-hidden">
+                            <div class="service-card-media ratio ratio-16x9 overflow-hidden">
+                                <img src="https://i.pinimg.com/1200x/1e/69/0a/1e690a5806f247c7d391bee9ffdde3d6.jpg"
+                                    alt="Full-Service Wedding Planners" class="img-fluid w-100 h-100 object-fit-cover"
+                                    loading="lazy">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <h3 class="h5 mb-2">Wedding Planning</h3>
+                                <p class="text-muted small mb-4 flex-grow-1">Partner with dedicated wedding planners for
+                                    budgeting, guest hospitality, vendor timelines, and seamless execution.</p>
+                                <a href="contact.html?subject=Wedding%20Planning"
+                                    class="btn btn-service-explore rounded-pill px-4 align-self-start fw-semibold">
+                                    Explore <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+
+                    <div class="col-md-6 col-lg-4 reveal-on-scroll">
+                        <article class="card service-card border-0 rounded-4 shadow-sm h-100 overflow-hidden">
+                            <div class="service-card-media ratio ratio-16x9 overflow-hidden">
+                                <img src="https://i.pinimg.com/736x/60/2f/2c/602f2c61d5ed96d220c0f7bcc64ca821.jpg"
+                                    alt="Wedding Sangeet Music and Entertainment"
+                                    class="img-fluid w-100 h-100 object-fit-cover" loading="lazy">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <h3 class="h5 mb-2">Music &amp; Entertainment</h3>
+                                <p class="text-muted small mb-4 flex-grow-1">Energize your sangeet and baraat with live
+                                    bands, wedding DJs, dhol performers, and sangeet choreographers.</p>
+                                <a href="contact.html?subject=Music%20%26%20Entertainment"
+                                    class="btn btn-service-explore rounded-pill px-4 align-self-start fw-semibold">
+                                    Explore <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section id="how-it-works" class="py-5 how-works-section">
+            <div class="container px-3 px-lg-4 py-lg-3">
+                <div class="text-center mx-auto section-header mb-4 mb-lg-5 reveal-on-scroll">
+                    <span class="section-eyebrow text-uppercase fw-bold large">Simple Process</span>
+                    <h2 class="display-6 fw-normal mt-2 mb-2 section-heading">How WedSathi Works</h2>
+                    <p class="text-muted mb-0">From your first shortlist to final bookings, plan every celebration in 4
+                        simple steps.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-sm-6 col-lg-3 reveal-on-scroll">
+                        <div class="card step-card border-0 rounded-4 shadow-sm h-100 p-4 text-center">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="step-number badge rounded-pill px-3 py-2">Step 01</span>
+                                <span
+                                    class="step-icon-wrap rounded-circle d-inline-flex align-items-center justify-content-center">
+                                    <i class="bi bi-compass"></i>
+                                </span>
+                            </div>
+                            <h3 class="h5 mb-2">Explore Wedding Services</h3>
+                            <p class="text-muted small mb-0">Sign up or browse across cities and categories to discover
+                                venues, artists, and planners that fit your vision.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 reveal-on-scroll">
+                        <div class="card step-card border-0 rounded-4 shadow-sm h-100 p-4 text-center">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="step-number badge rounded-pill px-3 py-2">Step 02</span>
+                                <span
+                                    class="step-icon-wrap rounded-circle d-inline-flex align-items-center justify-content-center">
+                                    <i class="bi bi-heart"></i>
+                                </span>
+                            </div>
+                            <h3 class="h5 mb-2">Choose Your Preferred Vendors</h3>
+                            <p class="text-muted small mb-0">Compare portfolios, services, and packages side by side to
+                                shortlist your favourite vendors.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 reveal-on-scroll">
+                        <div class="card step-card border-0 rounded-4 shadow-sm h-100 p-4 text-center">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="step-number badge rounded-pill px-3 py-2">Step 03</span>
+                                <span
+                                    class="step-icon-wrap rounded-circle d-inline-flex align-items-center justify-content-center">
+                                    <i class="bi bi-chat-dots"></i>
+                                </span>
+                            </div>
+                            <h3 class="h5 mb-2">Connect With Service Providers</h3>
+                            <p class="text-muted small mb-0">Message vendors directly, check date availability, and
+                                request customized quotes without middlemen.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 reveal-on-scroll">
+                        <div class="card step-card border-0 rounded-4 shadow-sm h-100 p-4 text-center">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="step-number badge rounded-pill px-3 py-2">Step 04</span>
+                                <span
+                                    class="step-icon-wrap rounded-circle d-inline-flex align-items-center justify-content-center">
+                                    <i class="bi bi-calendar2-check"></i>
+                                </span>
+                            </div>
+                            <h3 class="h5 mb-2">Plan Your Dream Wedding</h3>
+                            <p class="text-muted small mb-0">Finalize bookings smoothly and celebrate every ritual with
+                                complete peace of mind.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Why Choose WedSathi -->
+        <section id="why-choose" class="py-5 why-choose-section">
+            <div class="container px-3 px-lg-4 py-lg-3">
+                <div class="text-center mx-auto section-header mb-4 mb-lg-5 reveal-on-scroll">
+                    <span class="section-eyebrow text-uppercase fw-bold large">The WedSathi Advantage</span>
+                    <h2 class="display-6 fw-normal mt-2 mb-2 section-heading">Why Choose WedSathi</h2>
+                    <p class="text-muted mb-0">Created to simplify your planning journey, connect you with the right
+                        vendors and make every moment enjoyable.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4 reveal-on-scroll">
+                        <div class="card why-card border-0 rounded-4 shadow-sm h-100 p-4">
+                            <div
+                                class="why-icon-box rounded-3 d-inline-flex align-items-center justify-content-center mb-3">
+                                <i class="bi bi-grid-1x2-fill"></i>
+                            </div>
+                            <h3 class="h5 mb-2">Multiple Wedding Services in One Platform</h3>
+                            <p class="text-muted small mb-0">Find venues, photography, makeup, mehndi, catering, decor,
+                                attire, planners, and entertainment under one roof.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 reveal-on-scroll">
+                        <div class="card why-card border-0 rounded-4 shadow-sm h-100 p-4">
+                            <div
+                                class="why-icon-box rounded-3 d-inline-flex align-items-center justify-content-center mb-3">
+                                <i class="bi bi-shield-check"></i>
+                            </div>
+                            <h3 class="h5 mb-2">Trusted &amp; Verified Vendors</h3>
+                            <p class="text-muted small mb-0">Connect with reliable wedding professionals reviewed for
+                                quality, punctuality, and festive craftsmanship.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 reveal-on-scroll">
+                        <div class="card why-card border-0 rounded-4 shadow-sm h-100 p-4">
+                            <div
+                                class="why-icon-box rounded-3 d-inline-flex align-items-center justify-content-center mb-3">
+                                <i class="bi bi-search"></i>
+                            </div>
+                            <h3 class="h5 mb-2">Easy Vendor Discovery</h3>
+                            <p class="text-muted small mb-0">Quickly filter and explore service providers by city,
+                                celebration type, and aesthetic preferences.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 reveal-on-scroll">
+                        <div class="card why-card border-0 rounded-4 shadow-sm h-100 p-4">
+                            <div
+                                class="why-icon-box rounded-3 d-inline-flex align-items-center justify-content-center mb-3">
+                                <i class="bi bi-sliders"></i>
+                            </div>
+                            <h3 class="h5 mb-2">Different Options to Compare</h3>
+                            <p class="text-muted small mb-0">Evaluate multiple vendor styles, deliverables, and quotes
+                                together so every decision fits your budget.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 reveal-on-scroll">
+                        <div class="card why-card border-0 rounded-4 shadow-sm h-100 p-4">
+                            <div
+                                class="why-icon-box rounded-3 d-inline-flex align-items-center justify-content-center mb-3">
+                                <i class="bi bi-chat-square-heart"></i>
+                            </div>
+                            <h3 class="h5 mb-2">Easy Communication With Vendors</h3>
+                            <p class="text-muted small mb-0">Share your ceremony requirements directly and get prompt
+                                responses from service providers.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 reveal-on-scroll">
+                        <div class="card why-card border-0 rounded-4 shadow-sm h-100 p-4">
+                            <div
+                                class="why-icon-box rounded-3 d-inline-flex align-items-center justify-content-center mb-3">
+                                <i class="bi bi-stars"></i>
+                            </div>
+                            <h3 class="h5 mb-2">Hassle-Free Wedding Planning</h3>
+                            <p class="text-muted small mb-0">Enjoy a convenient booking experience that lets you focus
+                                on making memories with loved ones.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Wedding Inspiration Gallery -->
+        <section id="wedding-inspiration" class="py-5 inspiration-section">
+            <div class="container px-3 px-lg-4 py-lg-3">
+                <div class="text-center mx-auto section-header mb-4 mb-lg-5 reveal-on-scroll">
+                    <span class="section-eyebrow text-uppercase fw-bold small">Real Celebrations</span>
+                    <h2 class="display-6 fw-normal mt-2 mb-2 section-heading">Wedding Inspiration Gallery</h2>
+                    <p class="text-muted mb-0">Glimpses of timeless Indian weddings, bridal styling, mandap artistry,
+                        and joyous rituals.</p>
+                </div>
+
+                <div class="row g-3 g-md-4">
+                    <div class="col-sm-6 col-lg-4 reveal-on-scroll">
+                        <figure class="gallery-card position-relative rounded-4 overflow-hidden shadow-sm mb-0">
+                            <div class="ratio ratio-4x3">
+                                <img src="https://i.pinimg.com/736x/ae/47/61/ae4761165fd4d983f3c12b5f3412addc.jpg"
+                                    alt="Traditional Indian wedding ceremony rituals"
+                                    class="img-fluid w-100 h-100 object-fit-cover" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption d-flex align-items-end p-3">
+                                <span class="badge rounded-pill gallery-tag">Indian Weddings</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-4 reveal-on-scroll">
+                        <figure class="gallery-card position-relative rounded-4 overflow-hidden shadow-sm mb-0">
+                            <div class="ratio ratio-4x3">
+                                <img src="https://i.pinimg.com/1200x/64/e7/37/64e73722c795b3502187e0b4df3c8c3b.jpg"
+                                    alt="Bridal jewellery and traditional Indian wedding look"
+                                    class="img-fluid w-100 h-100 object-fit-cover" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption d-flex align-items-end p-3">
+                                <span class="badge rounded-pill gallery-tag">Bridal Looks</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-4 reveal-on-scroll">
+                        <figure class="gallery-card position-relative rounded-4 overflow-hidden shadow-sm mb-0">
+                            <div class="ratio ratio-4x3">
+                                <img src="https://i.pinimg.com/736x/e9/9b/68/e99b68d4df6e2449e75e48977633100f.jpg"
+                                    alt="Floral Indian wedding mandap decoration"
+                                    class="img-fluid w-100 h-100 object-fit-cover" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption d-flex align-items-end p-3">
+                                <span class="badge rounded-pill gallery-tag">Mandap Decoration</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-4 reveal-on-scroll">
+                        <figure class="gallery-card position-relative rounded-4 overflow-hidden shadow-sm mb-0">
+                            <div class="ratio ratio-4x3">
+                                <img src="https://i.pinimg.com/236x/d8/b8/03/d8b80304c35b059afb5ad3c266002f72.jpg"
+                                    alt="Bridal mehndi ceremony henna art"
+                                    class="img-fluid w-100 h-100 object-fit-cover" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption d-flex align-items-end p-3">
+                                <span class="badge rounded-pill gallery-tag">Mehndi Ceremonies</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-4 reveal-on-scroll">
+                        <figure class="gallery-card position-relative rounded-4 overflow-hidden shadow-sm mb-0">
+                            <div class="ratio ratio-4x3">
+                                <img src="https://images.unsplash.com/photo-1621801306185-8c0ccf9c8eb8?auto=format&fit=crop&w=900&q=80"
+                                    alt="Candid Indian wedding photography of couple hands"
+                                    class="img-fluid w-100 h-100 object-fit-cover" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption d-flex align-items-end p-3">
+                                <span class="badge rounded-pill gallery-tag">Wedding Photography</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-4 reveal-on-scroll">
+                        <figure class="gallery-card position-relative rounded-4 overflow-hidden shadow-sm mb-0">
+                            <div class="ratio ratio-4x3">
+                                <img src="https://i.pinimg.com/736x/47/14/ff/4714ffa3165df1b7caca5910f52e1496.jpg"
+                                    alt="Festive Haldi ceremony celebration"
+                                    class="img-fluid w-100 h-100 object-fit-cover" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption d-flex align-items-end p-3">
+                                <span class="badge rounded-pill gallery-tag">Haldi Celebrations</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Join Our Wedding Community / Call To Action Section -->
+        <section id="join-community" class="py-5 about-cta-section">
+            <div class="container px-3 px-lg-4">
+                <div class="about-cta-banner rounded-4 p-4 p-md-5 text-white text-center shadow-lg reveal-on-scroll">
+                    <span class="cta-pill badge rounded-pill px-4 py-3 mb-3 text-uppercase fw-semibold">Join Our
+                        Wedding Community</span>
+                    <h2 class="display-4 fw-normal mb-3">Your Dream Wedding Starts Here!</h2>
+                    <p class="lead col-md-10 col-lg-8 col-xl-7 mx-auto mb-4 text-white text-opacity-75">Find everything
+                        you need to make your special day unforgettable—explore verified vendors, compare options, and
+                        start planning with WedSathi.</p>
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                        <a href="#services-section" class="btn btn-cta-light rounded-pill px-4 py-2 fw-semibold">
+                            Explore Services
+                        </a>
+                        <a href="contact.html" class="btn btn-outline-light rounded-pill px-4 py-2 fw-semibold">
+                            Start Planning Today
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-5 site-footer">
+        <div class="container px-3 px-lg-4">
+            <div class="row g-4 pb-4 border-bottom border-light border-opacity-25">
+                <div class="col-md-6">
+                    <a class="d-inline-flex align-items-center gap-2 text-white text-decoration-none fw-bold fs-4"
+                        href="index.html">
+                        <svg class="brand-logo" width="32" height="24" viewBox="0 0 40 28" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path
+                                d="M12.5 3C7.8 3 4 6.7 4 11.3C4 18.2 13.4 23.8 20 26C26.6 23.8 36 18.2 36 11.3C36 6.7 32.2 3 27.5 3C24.5 3 21.9 4.5 20 6.9C18.1 4.5 15.5 3 12.5 3Z"
+                                stroke="white" stroke-width="2.4" stroke-linejoin="round" />
+                            <path d="M13 10.5C15.5 8 18.5 10.5 20 14C21.5 10.5 24.5 8 27 10.5" stroke="white"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span>WedSathi</span>
+                    </a>
+                    <p class="mt-2 mb-0 opacity-75">Venues, vendors and planning help in one place.</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h5 class="h6 text-uppercase fw-bold mb-3">Explore</h5>
+                    <ul class="list-unstyled d-grid gap-2 mb-0">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h5 class="h6 text-uppercase fw-bold mb-3">Reach us</h5>
+                    <p class="mb-0 opacity-75">hello@wedsathi.example<br>+91 00000 00000</p>
+                </div>
+            </div>
+            <p class="small mb-0 pt-3 opacity-75">© 2026 WedSathi</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

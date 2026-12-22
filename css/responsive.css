@@ -1,0 +1,136 @@
+@media (max-width: 991.98px) {
+    .main-navbar .navbar-collapse {
+        margin-top: 0.6rem;
+        padding-top: 0.5rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.22);
+    }
+
+    .main-navbar .nav-link {
+        padding: 0.5rem 0.25rem;
+    }
+
+    .main-navbar .nav-link.active {
+        font-weight: 700;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .city-dropdown-btn {
+        width: 170px;
+    }
+
+    .city-dropdown-menu {
+        min-width: 170px;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+
+    .hero-city-select {
+        border-left: none !important;
+    }
+
+    .hero .search .form-select,
+    .hero .search .btn-pink {
+        border-radius: 4px !important;
+    }
+
+    .meet-media,
+    .about-media {
+        border-width: 4px;
+    }
+
+    .about-banner {
+        padding-top: 2.5rem !important;
+        padding-bottom: 2.5rem !important;
+    }
+
+    .about-platform-badge {
+        left: 0.75rem;
+        right: 0.75rem;
+        bottom: 0.75rem;
+    }
+
+    .map {
+        height: 200px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .city-dropdown-btn {
+        width: 145px;
+        height: 30px;
+        font-size: 0.82rem;
+        padding: 0 10px;
+    }
+
+    .main-navbar .navbar-brand {
+        font-size: 1.25rem;
+    }
+
+    .nav-search-btn {
+        width: 32px;
+        height: 32px;
+        font-size: 0.85rem;
+    }
+
+    .nav-login-btn {
+        font-size: 0.82rem;
+        padding-top: 0.32rem;
+        padding-bottom: 0.32rem;
+    }
+
+    .w-sm-auto {
+        width: 100%;
+    }
+}
+
+@media (min-width: 576px) {
+    .w-sm-auto {
+        width: auto !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .topbar a,
+    .main-navbar .nav-link,
+    .nav-search-btn,
+    .nav-login-btn,
+    .btn-pink,
+    .btn-outline-deep,
+    .btn-secondary-theme,
+    .btn-primary-outline,
+    .btn-service-explore,
+    .btn-cta-light,
+    .about-pillar-card,
+    .about-media img,
+    .service-card,
+    .service-card-media img,
+    .step-card,
+    .why-card,
+    .gallery-card img,
+    .reveal-on-scroll,
+    .lift,
+    footer a {
+        transition: none;
+    }
+
+    .reveal-on-scroll {
+        opacity: 1;
+        transform: none;
+    }
+
+    .about-pillar-card:hover,
+    .about-media:hover img,
+    .service-card:hover,
+    .service-card:hover .service-card-media img,
+    .step-card:hover,
+    .why-card:hover,
+    .gallery-card:hover img,
+    .btn-secondary-theme:hover,
+    .btn-cta-light:hover,
+    .lift:hover {
+        transform: none;
+    }
+}

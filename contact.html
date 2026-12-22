@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact us | WedSathi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Marcellus&display=swap"
+        rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/responsive.css" rel="stylesheet">
+</head>
+
+<body>
+    <header class="site-header sticky-top">
+        <div class="topbar py-2">
+            <div class="container px-3 px-lg-4">
+                <div class="d-flex justify-content-between align-items-center gap-2">
+                    <div class="d-flex align-items-center gap-2 gap-md-3 gap-lg-4">
+                        <span class="topbar-tagline d-none d-md-inline">India’s Favourite Wedding Planning
+                            Platform</span>
+                        <div class="dropdown custom-dropdown-style">
+                            <button
+                                class="btn btn-light btn-sm city-dropdown-btn d-flex justify-content-between align-items-center"
+                                type="button" id="cityDropdownBtn" data-bs-toggle="dropdown" aria-expanded="false"
+                                aria-label="Select City">
+                                <span id="selectedCity" class="text-truncate">All Cities</span>
+                                <i class="bi bi-caret-down-fill ms-2"></i>
+                            </button>
+                            <ul class="dropdown-menu city-dropdown-menu shadow-sm" aria-labelledby="cityDropdownBtn">
+                                <li><a class="dropdown-item city-option active" href="#" data-city="All Cities">All
+                                        Cities</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Bihar">Bihar</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Delhi NCR">Delhi NCR</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Mumbai">Mumbai</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Bangalore">Bangalore</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Hyderabad">Hyderabad</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Chennai">Chennai</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Pune">Pune</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Kolkata">Kolkata</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Jaipur">Jaipur</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Udaipur">Udaipur</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Goa">Goa</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Chandigarh">Chandigarh</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Ahmedabad">Ahmedabad</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Lucknow">Lucknow</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center gap-3 gap-md-4 topbar-actions small">
+                        <a href="#" class="d-inline-flex align-items-center gap-1 gap-sm-2" aria-label="Write A Review">
+                            <i class="bi bi-pencil-square"></i>
+                            <span class="d-none d-sm-inline">Write A Review</span>
+                        </a>
+                        <a href="#" class="d-inline-flex align-items-center gap-1 gap-sm-2" aria-label="Download App">
+                            <i class="bi bi-phone"></i>
+                            <span class="d-none d-sm-inline">Download App</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-navbar">
+            <nav class="navbar navbar-expand-lg navbar-dark py-2" aria-label="Main navigation">
+                <div class="container px-3 px-lg-4">
+                    <a class="navbar-brand d-flex align-items-center gap-2 fw-bold me-lg-4" href="index.html">
+                        <svg class="brand-logo" width="32" height="24" viewBox="0 0 40 28" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path
+                                d="M12.5 3C7.8 3 4 6.7 4 11.3C4 18.2 13.4 23.8 20 26C26.6 23.8 36 18.2 36 11.3C36 6.7 32.2 3 27.5 3C24.5 3 21.9 4.5 20 6.9C18.1 4.5 15.5 3 12.5 3Z"
+                                stroke="white" stroke-width="2.4" stroke-linejoin="round" />
+                            <path d="M13 10.5C15.5 8 18.5 10.5 20 14C21.5 10.5 24.5 8 27 10.5" stroke="white"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span>WedSathi</span>
+                    </a>
+
+                    <div class="d-flex align-items-center gap-2 order-lg-3">
+                        <a href="contact.html" class="btn nav-login-btn rounded-pill px-3 px-sm-4 fw-semibold">Plan my
+                            wedding</a>
+                        <button class="navbar-toggler border-0 ms-1" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
+                            aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    </div>
+
+                    <div class="collapse navbar-collapse order-lg-2" id="menu">
+                        <ul class="navbar-nav mx-auto gap-lg-2 gap-xl-3 py-2 py-lg-0">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                            <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+                            <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                            <li class="nav-item"><a class="nav-link active" aria-current="page"
+                                    href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class=" about-banner text-center text-white py-5">
+            <div class="container ">
+                <h1 class="display-5 fw-normal mb-2">Contact us</h1>
+                <p class="lead mb-0 opacity-90">Tell us about your celebration</p>
+            </div>
+        </section>
+
+        <section class="py-5 contact-section">
+            <div class="container px-3 px-lg-4">
+                <div class="text-center mx-auto meet-header mb-4 mb-lg-5">
+                    <span class="meet-eyebrow text-uppercase fw-bold small">Reach Out</span>
+                    <h2 class="display-6 fw-normal mt-1 mb-2">Get in touch</h2>
+                    <p class="text-muted mb-0">Share your wedding dates, city, and vendor preferences—our planners will
+                        reply within 24 hours.</p>
+                </div>
+
+                <div class="row g-4 g-lg-5 align-items-stretch">
+                    <div class="col-lg-4">
+                        <div class="card border-0 shadow-sm rounded-4 p-4 h-100 contact-info-card">
+                            <h3 class="h4 mb-3">Planner Desk</h3>
+                            <p class="text-muted small mb-4">Prefer speaking directly with a coordinator? Reach us using
+                                the details below.</p>
+
+                            <ul class="list-unstyled d-grid gap-3 mb-0">
+                                <li class="d-flex align-items-start gap-3">
+                                    <span
+                                        class="contact-icon-badge rounded-circle d-inline-flex align-items-center justify-content-center flex-shrink-0">
+                                        <i class="bi bi-envelope text-pink"></i>
+                                    </span>
+                                    <div>
+                                        <div class="small text-muted">Email</div>
+                                        <a href="mailto:hello@wedsathi.example"
+                                            class="fw-semibold text-decoration-none">hello@wedsathi.example</a>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-start gap-3">
+                                    <span
+                                        class="contact-icon-badge rounded-circle d-inline-flex align-items-center justify-content-center flex-shrink-0">
+                                        <i class="bi bi-telephone text-pink"></i>
+                                    </span>
+                                    <div>
+                                        <div class="small text-muted">Phone</div>
+                                        <a href="tel:+910000000000" class="fw-semibold text-decoration-none">+9100000
+                                            00000</a>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-start gap-3">
+                                    <span
+                                        class="contact-icon-badge rounded-circle d-inline-flex align-items-center justify-content-center flex-shrink-0">
+                                        <i class="bi bi-clock text-pink"></i>
+                                    </span>
+                                    <div>
+                                        <div class="small text-muted">Working Hours</div>
+                                        <span class="fw-medium">Monday to Saturday, 10 am to 7 pm</span>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-start gap-3">
+                                    <span
+                                        class="contact-icon-badge rounded-circle d-inline-flex align-items-center justify-content-center flex-shrink-0">
+                                        <i class="bi bi-geo-alt text-pink"></i>
+                                    </span>
+                                    <div>
+                                        <div class="small text-muted">Office</div>
+                                        <span class="fw-medium">Office address to be added</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-8">
+                        <div class="card border-0 shadow-sm rounded-4 p-4 p-md-5 h-100 contact-form-card">
+                            <form id="contactForm" class="row g-3" novalidate>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-medium" for="name">Name</label>
+                                    <input class="form-control" id="name" name="name" type="text"
+                                        placeholder="Your full name" required>
+                                    <div class="invalid-feedback">Enter a valid name.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-medium" for="email">Email</label>
+                                    <input class="form-control" id="email" name="email" type="email"
+                                        placeholder="you@example.com" required>
+                                    <div class="invalid-feedback">Enter a valid email.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-medium" for="phone">Phone number</label>
+                                    <input class="form-control" id="phone" name="phone" type="tel"
+                                        placeholder="+91 98765 43210" pattern="[0-9+\s-]{7,18}" required>
+                                    <div class="invalid-feedback">Enter a valid phone number.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-medium" for="subject">Subject</label>
+                                    <input class="form-control" id="subject" name="subject" type="text"
+                                        placeholder="Venues, Photography, Décor..." required>
+                                    <div class="invalid-feedback">Enter a valid subject.</div>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label fw-medium" for="message">Message</label>
+                                    <textarea class="form-control" id="message" name="message" rows="5"
+                                        placeholder="Tell us your wedding city, tentative dates, and guest count..."
+                                        minlength="10" required></textarea>
+                                    <div class="invalid-feedback">Write at least 10 characters.</div>
+                                </div>
+                                <div class="col-12 pt-1">
+                                    <button type="submit"
+                                        class="btn btn-pink rounded-pill px-4 py-2 fw-semibold w-100 w-sm-auto">
+                                        Send message
+                                    </button>
+                                    <p id="formStatus" class="mt-3 mb-0 small d-none" role="status" aria-live="polite">
+                                    </p>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map mt-5 rounded-4 d-flex align-items-center justify-content-center text-muted fw-medium">
+                    <span><i class="bi bi-map text-pink me-2"></i>Map will appear here</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-5 site-footer">
+        <div class="container px-3 px-lg-4">
+            <div class="row g-4 pb-4 border-bottom border-light border-opacity-25">
+                <div class="col-md-6">
+                    <a class="d-inline-flex align-items-center gap-2 text-white text-decoration-none fw-bold fs-4"
+                        href="index.html">
+                        <svg class="brand-logo" width="32" height="24" viewBox="0 0 40 28" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path
+                                d="M12.5 3C7.8 3 4 6.7 4 11.3C4 18.2 13.4 23.8 20 26C26.6 23.8 36 18.2 36 11.3C36 6.7 32.2 3 27.5 3C24.5 3 21.9 4.5 20 6.9C18.1 4.5 15.5 3 12.5 3Z"
+                                stroke="white" stroke-width="2.4" stroke-linejoin="round" />
+                            <path d="M13 10.5C15.5 8 18.5 10.5 20 14C21.5 10.5 24.5 8 27 10.5" stroke="white"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span>WedSathi</span>
+                    </a>
+                    <p class="mt-2 mb-0 opacity-75">Venues, vendors and planning help in one place.</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h5 class="h6 text-uppercase fw-bold mb-3">Explore</h5>
+                    <ul class="list-unstyled d-grid gap-2 mb-0">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h5 class="h6 text-uppercase fw-bold mb-3">Reach us</h5>
+                    <p class="mb-0 opacity-75">hello@wedsathi.example<br>+91 00000 00000</p>
+                </div>
+            </div>
+            <p class="small mb-0 pt-3 opacity-75">© 2026 WedSathi</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
