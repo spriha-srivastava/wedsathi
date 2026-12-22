@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blog Details | WedSathi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Marcellus&display=swap"
+        rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/responsive.css" rel="stylesheet">
+    <style>
+        .blog-details-section {
+            background-color: var(--soft-tint);
+        }
+
+        .blog-tag {
+            background-color: rgba(196, 61, 104, 0.1);
+            color: var(--secondary);
+        }
+
+        .blog-author-avatar {
+            width: 44px;
+            height: 44px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            font-size: 0.88rem;
+        }
+
+        .blog-article-content h2 {
+            color: var(--primary);
+            margin-top: 1.75rem;
+            margin-bottom: 0.75rem;
+            font-size: 1.5rem;
+        }
+
+        .blog-article-content p,
+        .blog-article-content li {
+            color: #4f4656;
+            line-height: 1.8;
+        }
+
+        .blog-callout {
+            background-color: var(--soft);
+            border-left: 4px solid var(--secondary);
+        }
+
+        .blog-back-link {
+            color: var(--primary);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .blog-back-link:hover {
+            color: var(--secondary);
+        }
+
+        .blog-card {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 14px 30px rgba(41, 35, 51, 0.12) !important;
+        }
+
+        .blog-card-media {
+            background-color: var(--soft);
+        }
+
+        .blog-card-media img {
+            transition: transform 0.4s ease;
+        }
+
+        .blog-card:hover .blog-card-media img {
+            transform: scale(1.05);
+        }
+
+        .blog-read-btn {
+            background-color: rgba(196, 61, 104, 0.1);
+            color: var(--secondary);
+            border: 1px solid rgba(196, 61, 104, 0.28);
+            transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .blog-read-btn:hover,
+        .blog-read-btn:focus {
+            background-color: var(--secondary);
+            border-color: var(--secondary);
+            color: #fff;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .blog-back-link,
+            .blog-card,
+            .blog-card-media img,
+            .blog-read-btn {
+                transition: none;
+            }
+
+            .blog-card:hover,
+            .blog-card:hover .blog-card-media img {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header sticky-top">
+        <!-- Div 1: Top Utility Bar -->
+        <div class="topbar py-2">
+            <div class="container px-3 px-lg-4">
+                <div class="d-flex justify-content-between align-items-center gap-2">
+                    <div class="d-flex align-items-center gap-2 gap-md-3 gap-lg-4">
+                        <span class="topbar-tagline d-none d-md-inline">India’s Favourite Wedding Planning
+                            Platform</span>
+                        <div class="dropdown custom-dropdown-style">
+                            <button
+                                class="btn btn-light btn-sm city-dropdown-btn d-flex justify-content-between align-items-center"
+                                type="button" id="cityDropdownBtn" data-bs-toggle="dropdown" aria-expanded="false"
+                                aria-label="Select City">
+                                <span id="selectedCity" class="text-truncate">All Cities</span>
+                                <i class="bi bi-caret-down-fill ms-2"></i>
+                            </button>
+                            <ul class="dropdown-menu city-dropdown-menu shadow-sm" aria-labelledby="cityDropdownBtn">
+                                <li><a class="dropdown-item city-option active" href="#" data-city="All Cities">All
+                                        Cities</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Bihar">Bihar</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Delhi NCR">Delhi NCR</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Mumbai">Mumbai</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Bangalore">Bangalore</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Hyderabad">Hyderabad</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Chennai">Chennai</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Pune">Pune</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Kolkata">Kolkata</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Jaipur">Jaipur</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Udaipur">Udaipur</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Goa">Goa</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Chandigarh">Chandigarh</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Ahmedabad">Ahmedabad</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Lucknow">Lucknow</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center gap-3 gap-md-4 topbar-actions small">
+                        <a href="#" class="d-inline-flex align-items-center gap-1 gap-sm-2" aria-label="Write A Review">
+                            <i class="bi bi-pencil-square"></i>
+                            <span class="d-none d-sm-inline">Write A Review</span>
+                        </a>
+                        <a href="#" class="d-inline-flex align-items-center gap-1 gap-sm-2" aria-label="Download App">
+                            <i class="bi bi-phone"></i>
+                            <span class="d-none d-sm-inline">Download App</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Div 2: Main Pink Navbar -->
+        <div class="main-navbar">
+            <nav class="navbar navbar-expand-lg navbar-dark py-2" aria-label="Main navigation">
+                <div class="container px-3 px-lg-4">
+                    <a class="navbar-brand d-flex align-items-center gap-2 fw-bold me-lg-4" href="index.html">
+                        <svg class="brand-logo" width="32" height="24" viewBox="0 0 40 28" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path
+                                d="M12.5 3C7.8 3 4 6.7 4 11.3C4 18.2 13.4 23.8 20 26C26.6 23.8 36 18.2 36 11.3C36 6.7 32.2 3 27.5 3C24.5 3 21.9 4.5 20 6.9C18.1 4.5 15.5 3 12.5 3Z"
+                                stroke="white" stroke-width="2.4" stroke-linejoin="round" />
+                            <path d="M13 10.5C15.5 8 18.5 10.5 20 14C21.5 10.5 24.5 8 27 10.5" stroke="white"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span>WedSathi</span>
+                    </a>
+
+                    <div class="d-flex align-items-center gap-2 order-lg-3">
+                        <a href="contact.html" class="btn nav-login-btn rounded-pill px-3 px-sm-4 fw-semibold">Plan my
+                            wedding</a>
+                        <button class="navbar-toggler border-0 ms-1" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
+                            aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    </div>
+
+                    <div class="collapse navbar-collapse order-lg-2" id="menu">
+                        <ul class="navbar-nav mx-auto gap-lg-2 gap-xl-3 py-2 py-lg-0">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                            <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+                            <li class="nav-item"><a class="nav-link active" aria-current="page"
+                                    href="blog.html">Blog</a></li>
+                            <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Banner -->
+        <section class="banner text-center text-white py-5">
+            <div class="container">
+                <nav aria-label="breadcrumb" class="mb-3">
+                    <ol class="breadcrumb justify-content-center mb-0 large fs-4">
+                        <li class="breadcrumb-item"><a href="index.html"
+                                class="text-white text-opacity-75 text-decoration-none">Home</a></li>
+                        <li class="breadcrumb-item"><a href="blog.html"
+                                class="text-white text-opacity-75 text-decoration-none">Blog</a></li>
+                        <li class="breadcrumb-item active text-white" aria-current="page" id="breadcrumbTitle">Article
+                        </li>
+                    </ol>
+                </nav>
+                <p class="lead mb-0 fs-1 opacity-90">WedSathi Wedding Journal</p>
+            </div>
+        </section>
+
+        <!-- Blog Article Section -->
+        <section class="py-5 blog-details-section">
+            <div class="container px-3 px-lg-4">
+                <div class="row justify-content-center">
+                    <div class="col-lg-9">
+
+                        <article class="bg-white rounded-4 shadow-sm p-4 p-md-5">
+                            <!-- Meta Row -->
+                            <div class="d-flex flex-wrap align-items-center gap-3 mb-3">
+                                <span class="badge rounded-pill blog-tag px-3 py-2 fw-semibold"
+                                    id="articleCategory">Planning Tips</span>
+                                <span class="small text-muted" id="articleDate"><i class="bi bi-calendar3 me-1"></i>Dec
+                                    18, 2026</span>
+                                <span class="small text-muted" id="articleReadTime"><i class="bi bi-clock me-1"></i>5
+                                    min read</span>
+                            </div>
+
+                            <h1 class="display-6 fw-normal mb-4 section-heading" id="articleTitle">How to Plan Your
+                                12-Month Indian Wedding Timeline Without Stress</h1>
+
+                            <!-- Author -->
+                            <div class="d-flex align-items-center gap-3 pb-4 mb-4 border-bottom">
+                                <span
+                                    class="blog-author-avatar rounded-circle d-inline-flex align-items-center justify-content-center fw-bold text-white flex-shrink-0"
+                                    id="articleAuthorInitials">AD</span>
+                                <div>
+                                    <div class="fw-semibold" id="articleAuthor">Ananya Deshmukh</div>
+                                    <div class="small text-muted" id="articleAuthorRole">Senior Wedding Planner ·
+                                        WedSathi</div>
+                                </div>
+                            </div>
+
+                            <!-- Featured Image -->
+                            <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow-sm mb-4">
+                                <img id="articleImage"
+                                    src="https://image.wedmegood.com/resized/1900X/uploads/city_bg_image/1/north.jpg"
+                                    alt="Indian wedding celebration planning"
+                                    class="img-fluid w-100 h-100 object-fit-cover">
+                            </div>
+
+                            <!-- Article Body -->
+                            <div class="blog-article-content" id="articleBody">
+                                <p class="lead text-dark mb-4">Planning an Indian wedding brings two families, multiple
+                                    ceremonies, and dozens of moving parts together. Starting with a clear, realistic
+                                    timeline keeps both budgets and emotions calm from your roka all the way to the
+                                    vidaai.</p>
+
+                                <h2>1. Start With Dates, Guest Count, and Budget Priorities (10–12 Months Ahead)</h2>
+                                <p>Before touring venues or calling decorators, sit down with both families to agree on
+                                    three anchors: preferred muhurat windows, an approximate guest count, and your top
+                                    three celebration priorities—whether that is heritage hospitality, candid
+                                    photography, or memorable cuisine.</p>
+                                <p>Once your guest list has a clear range, booking a venue becomes faster because you
+                                    can rule out halls that feel too cramped or too large.</p>
+
+                                <h2>2. Lock In Your Core Vendors Early (6–9 Months Ahead)</h2>
+                                <p>Popular wedding venues, lead photographers, and sought-after bridal makeup artists
+                                    are often booked months in advance during peak November–February and April–May
+                                    seasons. Focus on booking these four pillars first:</p>
+                                <ul class="mb-4">
+                                    <li><strong>Wedding Venue &amp; Room Blocks:</strong> Confirm indoor weather
+                                        backups for outdoor lawns and check sound curfew rules.</li>
+                                    <li><strong>Photography &amp; Videography Team:</strong> Review full wedding
+                                        albums rather than only highlight reels before finalizing.</li>
+                                    <li><strong>Décor &amp; Mandap Designers:</strong> Share inspiration boards and
+                                        discuss flower seasonality so costs stay predictable.</li>
+                                    <li><strong>Bridal Makeup &amp; Mehndi Artists:</strong> Book trials early and
+                                        align timing for haldi, mehendi, and phera readiness.</li>
+                                </ul>
+
+                                <div class="blog-callout rounded-3 p-4 my-4">
+                                    <div class="fw-bold mb-1" style="color: var(--primary);"><i
+                                            class="bi bi-lightbulb me-2" style="color: var(--secondary);"></i>WedSathi
+                                        Planner Tip</div>
+                                    <p class="mb-0 small">Keep all vendor quotes, advance receipts, and function timings
+                                        in one shared folder accessible to one coordinator from each family so everyone
+                                        stays aligned without repeated phone calls.</p>
+                                </div>
+
+                                <h2>3. Finalize Outfits, Invitations, and Menu Tastings (3–5 Months Ahead)</h2>
+                                <p>Custom bridal lehengas and tailored groom sherwanis need time for embroidery and
+                                    fittings. During this window, schedule your catering tasting, finalize digital or
+                                    printed invitations, and map out choreography and music cues for sangeet night.</p>
+
+                                <h2>4. Confirm Logistics &amp; Function Checklists (Final Month)</h2>
+                                <p>Two weeks before your wedding week begins, circulate a crisp day-by-day call sheet
+                                    covering vendor arrival times, family transport, ritual samagri, and emergency
+                                    contacts. With logistics settled ahead of time, you and your loved ones can simply
+                                    enjoy every moment.</p>
+                            </div>
+
+                            <!-- Bottom Navigation & CTA -->
+                            <div
+                                class="d-flex flex-wrap justify-content-between align-items-center gap-3 pt-4 mt-5 border-top">
+                                <a href="blog.html"
+                                    class="btn btn-primary-outline rounded-pill px-4 py-2 fw-semibold w-100 w-sm-auto">
+                                    <i class="bi bi-arrow-left me-1"></i> Back to Blog
+                                </a>
+                                <a href="contact.html"
+                                    class="btn btn-secondary-theme rounded-pill px-4 py-2 fw-semibold w-100 w-sm-auto">
+                                    Plan Your Wedding With Us <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Related Blog Posts Section -->
+        <section class="py-5 bg-white">
+            <div class="container px-3 px-lg-4">
+                <div class="text-center mx-auto section-header mb-4 mb-lg-5">
+                    <span class="section-eyebrow text-uppercase fw-bold small">Keep Reading</span>
+                    <h2 class="display-6 fw-normal mt-2 mb-2 section-heading">Related Wedding Guides</h2>
+                    <p class="text-muted mb-0">Explore more practical ideas from the WedSathi planning journal.</p>
+                </div>
+
+                <div class="row g-4" id="relatedPostsGrid">
+                    <div class="col-md-6 col-lg-4">
+                        <article class="card blog-card border-0 rounded-4 shadow-sm h-100 overflow-hidden">
+                            <div class="blog-card-media ratio ratio-16x9 overflow-hidden">
+                                <img src="https://i.pinimg.com/1200x/d4/9e/ae/d49eaec1fd128542eb69857c51a214d0.jpg"
+                                    alt="Floral Indian wedding mandap decoration"
+                                    class="img-fluid w-100 h-100 object-fit-cover" loading="lazy">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center gap-2 mb-3">
+                                    <span class="badge rounded-pill blog-tag px-3 py-2">Decoration</span>
+                                    <span class="small text-muted">Dec 14, 2026</span>
+                                </div>
+                                <h3 class="h5 mb-2">Trending Mandap &amp; Floral Décor Ideas for Day and Evening Pheras
+                                </h3>
+                                <p class="text-muted small mb-4 flex-grow-1">Discover how marigold curtains, pastel rose
+                                    arches, and warm fairy lighting transform venues.</p>
+                                <a href="blog-details.html?post=mandap-decor"
+                                    class="btn btn-sm blog-read-btn rounded-pill px-4 py-2 align-self-start fw-semibold">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <article class="card blog-card border-0 rounded-4 shadow-sm h-100 overflow-hidden">
+                            <div class="blog-card-media ratio ratio-16x9 overflow-hidden">
+                                <img src="https://i.pinimg.com/736x/96/38/94/9638948e50ba28ee9d2f6921f29a73d6.jpg"
+                                    alt="Indian bridal lehenga and wedding jewellery styling"
+                                    class="img-fluid w-100 h-100 object-fit-cover" loading="lazy">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center gap-2 mb-3">
+                                    <span class="badge rounded-pill blog-tag px-3 py-2">Bridal Fashion</span>
+                                    <span class="small text-muted">Dec 10, 2026</span>
+                                </div>
+                                <h3 class="h5 mb-2">Choosing Bridal &amp; Groom Wear That Balances Heritage and Comfort
+                                </h3>
+                                <p class="text-muted small mb-4 flex-grow-1">Learn how to pick breathable silks, lehenga
+                                    borders, and coordinated sherwani palettes.</p>
+                                <a href="blog-details.html?post=bridal-fashion"
+                                    class="btn btn-sm blog-read-btn rounded-pill px-4 py-2 align-self-start fw-semibold">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <article class="card blog-card border-0 rounded-4 shadow-sm h-100 overflow-hidden">
+                            <div class="blog-card-media ratio ratio-16x9 overflow-hidden">
+                                <img src="images/service-venues.jpg" alt="Royal Indian palace wedding courtyard venue"
+                                    class="img-fluid w-100 h-100 object-fit-cover" loading="lazy">
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center gap-2 mb-3">
+                                    <span class="badge rounded-pill blog-tag px-3 py-2">Venues</span>
+                                    <span class="small text-muted">Dec 02, 2026</span>
+                                </div>
+                                <h3 class="h5 mb-2">Smart Venue Selection Checklist: Lawns, Banquets &amp; Heritage
+                                    Palaces</h3>
+                                <p class="text-muted small mb-4 flex-grow-1">Compare guest capacity, weather backups,
+                                    and catering policies before signing your contract.</p>
+                                <a href="blog-details.html?post=venue-selection"
+                                    class="btn btn-sm blog-read-btn rounded-pill px-4 py-2 align-self-start fw-semibold">
+                                    Read More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-5 site-footer">
+        <div class="container px-3 px-lg-4">
+            <div class="row g-4 pb-4 border-bottom border-light border-opacity-25">
+                <div class="col-md-6">
+                    <a class="d-inline-flex align-items-center gap-2 text-white text-decoration-none fw-bold fs-4"
+                        href="index.html">
+                        <svg class="brand-logo" width="32" height="24" viewBox="0 0 40 28" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path
+                                d="M12.5 3C7.8 3 4 6.7 4 11.3C4 18.2 13.4 23.8 20 26C26.6 23.8 36 18.2 36 11.3C36 6.7 32.2 3 27.5 3C24.5 3 21.9 4.5 20 6.9C18.1 4.5 15.5 3 12.5 3Z"
+                                stroke="white" stroke-width="2.4" stroke-linejoin="round" />
+                            <path d="M13 10.5C15.5 8 18.5 10.5 20 14C21.5 10.5 24.5 8 27 10.5" stroke="white"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span>WedSathi</span>
+                    </a>
+                    <p class="mt-2 mb-0 opacity-75">Venues, vendors and planning help in one place.</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h5 class="h6 text-uppercase fw-bold mb-3">Explore</h5>
+                    <ul class="list-unstyled d-grid gap-2 mb-0">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h5 class="h6 text-uppercase fw-bold mb-3">Reach us</h5>
+                    <p class="mb-0 opacity-75">hello@wedsathi.example<br>+91 00000 00000</p>
+                </div>
+            </div>
+            <p class="small mb-0 pt-3 opacity-75">© 2026 WedSathi</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const posts = {
+                'mandap-decor': {
+                    category: 'Decoration',
+                    date: 'Dec 14, 2026',
+                    readTime: '4 min read',
+                    title: 'Trending Mandap & Floral Décor Ideas for Day and Evening Pheras',
+                    author: 'Rhea Kapoor',
+                    initials: 'RK',
+                    role: 'Lead Décor Stylist · WedSathi',
+                    image: 'https://i.pinimg.com/1200x/d4/9e/ae/d49eaec1fd128542eb69857c51a214d0.jpg',
+                    alt: 'Floral Indian wedding mandap decoration',
+                    body: `
+                        <p class="lead text-dark mb-4">Your wedding mandap is the heart of the pheras and appears in almost every family portrait. Designing it around natural light and seasonal blooms creates effortless warmth without overcomplicating the stage.</p>
+                        <h2>Daytime Sunlight vs. Evening Ambience</h2>
+                        <p>For morning ceremonies, soft ivory drapes paired with marigold strands, mogra curtains, and pastel roses keep the mandap airy and photogenic. For evening pheras, warm amber uplights, brass bells, and floating candle pools add richness as dusk settles.</p>
+                        <h2>Smart Ways to Reuse Floral Elements</h2>
+                        <ul class="mb-4">
+                            <li>Repurpose sangeet entrance arches or photo backdrops into the welcome walkway the next afternoon.</li>
+                            <li>Choose locally grown marigold, rajnigandha, and jasmine alongside statement roses to stay on budget.</li>
+                            <li>Keep mandap pillars slim so guests seated around the courtyard enjoy an unobstructed view of the rituals.</li>
+                        </ul>
+                        <div class="blog-callout rounded-3 p-4 my-4">
+                            <div class="fw-bold mb-1" style="color: var(--primary);"><i class="bi bi-lightbulb me-2" style="color: var(--secondary);"></i>WedSathi Décor Tip</div>
+                            <p class="mb-0 small">Ask your decorator for a daytime lighting check alongside a 3D mood board so flower shades complement your bridal and groom outfits.</p>
+                        </div>
+                    `
+                },
+                'bridal-fashion': {
+                    category: 'Bridal Fashion',
+                    date: 'Dec 10, 2026',
+                    readTime: '5 min read',
+                    title: 'Choosing Bridal & Groom Wear That Balances Heritage and Comfort',
+                    author: 'Meera Nair',
+                    initials: 'MN',
+                    role: 'Bridal Styling Editor · WedSathi',
+                    image: 'https://i.pinimg.com/736x/96/38/94/9638948e50ba28ee9d2f6921f29a73d6.jpg',
+                    alt: 'Indian bridal lehenga and wedding jewellery styling',
+                    body: `
+                        <p class="lead text-dark mb-4">Indian wedding celebrations often stretch across six to eight hours per function. Picking outfits that feel as comfortable during the pheras as they look in portraits makes a remarkable difference.</p>
+                        <h2>Match Fabrics to the Season and Venue</h2>
+                        <p>Outdoor daytime haldi and mehndi events call for breathable organza, chanderi, or lightweight raw silk. Evening receptions and winter pheras pair beautifully with deeper velvet borders, zari brocades, and structured sherwanis.</p>
+                        <h2>Coordinating Couple Outfits Effortlessly</h2>
+                        <ul class="mb-4">
+                            <li>Instead of identical colors, echo one accent tone—such as matching an ivory sherwani safa or pocket square to the bride’s dupatta border.</li>
+                            <li>Schedule your final blouse and sherwani fitting at least two weeks before travel with your wedding footwear in hand.</li>
+                            <li>Pack a compact emergency kit with safety pins, double-sided fashion tape, and comfortable juttis.</li>
+                        </ul>
+                        <div class="blog-callout rounded-3 p-4 my-4">
+                            <div class="fw-bold mb-1" style="color: var(--primary);"><i class="bi bi-lightbulb me-2" style="color: var(--secondary);"></i>WedSathi Styling Tip</div>
+                            <p class="mb-0 small">Wear your bridal lehenga skirt for 15 minutes during the final trial to verify can-can weight and ease of walking around the mandap.</p>
+                        </div>
+                    `
+                },
+                'wedding-photography': {
+                    category: 'Photography',
+                    date: 'Dec 06, 2026',
+                    readTime: '4 min read',
+                    title: '10 Questions to Ask Before Booking Your Wedding Photographer',
+                    author: 'Kabir Malhotra',
+                    initials: 'KM',
+                    role: 'Photography Advisor · WedSathi',
+                    image: 'https://images.unsplash.com/photo-1621801306185-8c0ccf9c8eb8?auto=format&fit=crop&w=900&q=80',
+                    alt: 'Candid Indian wedding photography moment',
+                    body: `
+                        <p class="lead text-dark mb-4">After the flowers fade and the music ends, your photographs and wedding film keep the celebration alive. Asking the right questions early prevents surprises around deliverables and timelines.</p>
+                        <h2>What to Verify in Every Photography Quote</h2>
+                        <ul class="mb-4">
+                            <li>How many candid and traditional photographers will cover large ceremonies simultaneously?</li>
+                            <li>Can you review two full real wedding galleries from start to finish?</li>
+                            <li>What is the exact turnaround time for sneak peeks, edited photos, and the wedding film?</li>
+                            <li>Are travel, stay, and overtime hours clearly listed in writing?</li>
+                        </ul>
+                        <h2>Making Time for Effortless Couple Portraits</h2>
+                        <p>Build a dedicated 30-minute window before guest arrivals—ideally near golden hour—so your photographer can capture relaxed couple portraits without pulling you away from family.</p>
+                    `
+                },
+                'venue-selection': {
+                    category: 'Venues',
+                    date: 'Dec 02, 2026',
+                    readTime: '6 min read',
+                    title: 'Smart Venue Selection Checklist: Lawns, Banquets & Heritage Palaces',
+                    author: 'Vikramjit Sen',
+                    initials: 'VS',
+                    role: 'Venue Specialist · WedSathi',
+                    image: 'images/service-venues.jpg',
+                    alt: 'Royal Indian palace wedding courtyard venue',
+                    body: `
+                        <p class="lead text-dark mb-4">Your venue typically takes the largest share of the wedding budget and shapes guest comfort, décor scale, and function flow. Use a structured checklist during every site visit.</p>
+                        <h2>Key Checks During Your Venue Walkthrough</h2>
+                        <ul class="mb-4">
+                            <li><strong>Guest Flow &amp; Seating:</strong> Confirm separate spaces for buffet dining, stage viewing, and elderly guest seating.</li>
+                            <li><strong>Weather Backup:</strong> Ensure outdoor lawns have an indoor banquet hall reserved in case of unseasonal rain.</li>
+                            <li><strong>Vendor Policies:</strong> Clarify whether external decorators, DJs, and caterers are permitted or incur royalty fees.</li>
+                            <li><strong>Accommodation &amp; Parking:</strong> Check guest room proximity for outstation relatives and valet capacity for evening receptions.</li>
+                        </ul>
+                        <div class="blog-callout rounded-3 p-4 my-4">
+                            <div class="fw-bold mb-1" style="color: var(--primary);"><i class="bi bi-lightbulb me-2" style="color: var(--secondary);"></i>WedSathi Venue Tip</div>
+                            <p class="mb-0 small">Visit your shortlisted venue at the exact time of day your ceremony will take place so you can evaluate natural light, traffic, and acoustics.</p>
+                        </div>
+                    `
+                },
+                'haldi-mehndi': {
+                    category: 'Planning Tips',
+                    date: 'Nov 27, 2026',
+                    readTime: '4 min read',
+                    title: 'Planning Vibrant Haldi & Mehndi Ceremonies Guests Truly Enjoy',
+                    author: 'Ananya Deshmukh',
+                    initials: 'AD',
+                    role: 'Senior Wedding Planner · WedSathi',
+                    image: 'https://i.pinimg.com/736x/47/14/ff/4714ffa3165df1b7caca5910f52e1496.jpg',
+                    alt: 'Festive Indian haldi wedding ceremony celebration',
+                    body: `
+                        <p class="lead text-dark mb-4">Pre-wedding mornings like haldi and mehndi bring close friends and relatives together in relaxed, joyful colour. Thoughtful seating, shade, and pacing keep daytime celebrations energetic without tiring everyone out before evening rituals.</p>
+                        <h2>Set Up Comfortable Daytime Seating and Refreshments</h2>
+                        <p>Keep outdoor courtyards comfortable with shaded canopy drapes, low bolster seating, and chilled seasonal coolers alongside light chaat and fresh fruit counters.</p>
+                        <ul class="mb-4">
+                            <li>Book extra mehndi artists specifically for guests so wait times stay short and fun.</li>
+                            <li>Arrange waterproof floor mats and marigold petal baskets near the haldi seating area for easy cleanup.</li>
+                            <li>Build a cheerful acoustic or dhol playlist that keeps family conversations lively.</li>
+                        </ul>
+                    `
+                }
+            };
+
+            const params = new URLSearchParams(window.location.search);
+            const postKey = params.get('post');
+            const selectedPost = postKey && posts[postKey] ? posts[postKey] : null;
+
+            if (selectedPost) {
+                document.title = `${selectedPost.title} | WedSathi`;
+                document.getElementById('breadcrumbTitle').textContent = selectedPost.category;
+                document.getElementById('articleCategory').textContent = selectedPost.category;
+                document.getElementById('articleDate').innerHTML = `<i class="bi bi-calendar3 me-1"></i>${selectedPost.date}`;
+                document.getElementById('articleReadTime').innerHTML = `<i class="bi bi-clock me-1"></i>${selectedPost.readTime}`;
+                document.getElementById('articleTitle').textContent = selectedPost.title;
+                document.getElementById('articleAuthor').textContent = selectedPost.author;
+                document.getElementById('articleAuthorInitials').textContent = selectedPost.initials;
+                document.getElementById('articleAuthorRole').textContent = selectedPost.role;
+                const img = document.getElementById('articleImage');
+                img.src = selectedPost.image;
+                img.alt = selectedPost.alt;
+                document.getElementById('articleBody').innerHTML = selectedPost.body;
+            }
+        });
+    </script>
+</body>
+
+</html>

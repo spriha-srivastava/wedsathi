@@ -19,7 +19,7 @@
             <div class="container px-3 px-lg-4">
                 <div class="d-flex justify-content-between align-items-center gap-2">
                     <div class="d-flex align-items-center gap-2 gap-md-3 gap-lg-4">
-                        <span class="topbar-tagline large d-none d-md-inline">India’s Favourite Wedding Planning
+                        <span class="topbar-tagline d-none d-md-inline">India’s Favourite Wedding Planning
                             Platform</span>
                         <div class="dropdown custom-dropdown-style">
                             <button
@@ -30,8 +30,9 @@
                                 <i class="bi bi-caret-down-fill ms-2"></i>
                             </button>
                             <ul class="dropdown-menu city-dropdown-menu shadow-sm" aria-labelledby="cityDropdownBtn">
-                                <li><a class="dropdown-item city-option" href="#" data-city="All Cities">
-                                        Bihar</a></li>
+                                <li><a class="dropdown-item city-option active" href="#" data-city="All Cities">All
+                                        Cities</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Bihar">Bihar</a></li>
                                 <li><a class="dropdown-item city-option" href="#" data-city="Delhi NCR">Delhi NCR</a>
                                 </li>
                                 <li><a class="dropdown-item city-option" href="#" data-city="Mumbai">Mumbai</a></li>
@@ -68,7 +69,10 @@
             </div>
         </div>
 
-        <!-- Div 2: Main Pink Navbar -->
+
+
+        <!-- MAIN SECTION -->
+
         <div class="main-navbar">
             <nav class="navbar navbar-expand-lg navbar-dark py-2" aria-label="Main navigation">
                 <div class="container px-3 px-lg-4">
@@ -113,6 +117,7 @@
             </nav>
         </div>
     </header>
+
 
     <main>
         <section class="hero position-relative text-white text-center d-flex align-items-end overflow-hidden">
@@ -206,15 +211,27 @@
         </section>
     </main>
 
-    <footer class="py-5">
-        <div class="container">
-            <div class="row g-4">
-                <div class="col-md-6"><img src="images/logo.png" alt="WedSathi" height="44">
-                    <p class="mt-2">Venues, vendors and planning help in one place.</p>
+    <footer class="py-5 site-footer">
+        <div class="container px-3 px-lg-4">
+            <div class="row g-4 pb-4 border-bottom border-light border-opacity-25">
+                <div class="col-md-6">
+                    <a class="d-inline-flex align-items-center gap-2 text-white text-decoration-none fw-bold fs-4"
+                        href="index.html">
+                        <svg class="brand-logo" width="32" height="24" viewBox="0 0 40 28" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path
+                                d="M12.5 3C7.8 3 4 6.7 4 11.3C4 18.2 13.4 23.8 20 26C26.6 23.8 36 18.2 36 11.3C36 6.7 32.2 3 27.5 3C24.5 3 21.9 4.5 20 6.9C18.1 4.5 15.5 3 12.5 3Z"
+                                stroke="white" stroke-width="2.4" stroke-linejoin="round" />
+                            <path d="M13 10.5C15.5 8 18.5 10.5 20 14C21.5 10.5 24.5 8 27 10.5" stroke="white"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span>WedSathi</span>
+                    </a>
+                    <p class="mt-2 mb-0 opacity-75">Venues, vendors and planning help in one place.</p>
                 </div>
                 <div class="col-6 col-md-3">
-                    <h5>Explore</h5>
-                    <ul class="list-unstyled">
+                    <h5 class="h6 text-uppercase fw-bold mb-3">Explore</h5>
+                    <ul class="list-unstyled d-grid gap-2 mb-0">
                         <li><a href="index.html">Home</a></li>
                         <li><a href="about.html">About</a></li>
                         <li><a href="testimonials.html">Testimonials</a></li>
@@ -224,13 +241,36 @@
                     </ul>
                 </div>
                 <div class="col-6 col-md-3">
-                    <h5>Reach us</h5>
-                    <p>hello@wedsathi.example<br>+91 00000 00000</p>
+                    <h5 class="h6 text-uppercase fw-bold mb-3">Reach us</h5>
+                    <p class="mb-0 opacity-75">hello@wedsathi.example<br>+91 00000 00000</p>
                 </div>
             </div>
-            <p class="small mb-0">© 2026 WedSathi</p>
+            <p class="small mb-0 pt-3 opacity-75">© 2026 WedSathi</p>
         </div>
     </footer>
+
+    <!-- Search Modal -->
+    <div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title fw-bold" id="searchModalLabel">Search WedSathi</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="searchForm" class="input-group" novalidate>
+                        <input id="searchInput" name="q" type="search" class="form-control"
+                            placeholder="Search venues, vendors, cities..." aria-label="Search venues, vendors, cities"
+                            required>
+                        <button class="btn btn-deep" type="submit" aria-label="Submit search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </form>
+                    <div id="searchFeedback" class="small mt-2 d-none" role="status" aria-live="polite"></div>
+                </div>
+            </div>
+        </div>
+    </div>
 
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

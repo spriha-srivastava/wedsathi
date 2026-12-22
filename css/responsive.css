@@ -1,16 +1,30 @@
 @media (max-width: 991.98px) {
     .main-navbar .navbar-collapse {
-        margin-top: 0.6rem;
-        padding-top: 0.5rem;
+        margin-top: 0.65rem;
+        padding-top: 0.6rem;
+        padding-bottom: 0.4rem;
         border-top: 1px solid rgba(255, 255, 255, 0.22);
     }
 
     .main-navbar .nav-link {
-        padding: 0.5rem 0.25rem;
+        padding: 0.55rem 0.25rem;
     }
 
     .main-navbar .nav-link.active {
         font-weight: 700;
+    }
+
+    .about-who-section,
+    .about-platform-section,
+    .services-section,
+    .how-works-section,
+    .why-choose-section,
+    .inspiration-section,
+    .testimonials-section,
+    .faq-section,
+    .contact-section {
+        padding-top: 3rem !important;
+        padding-bottom: 3rem !important;
     }
 }
 
@@ -24,7 +38,7 @@
     }
 
     .hero {
-        min-height: 480px;
+        min-height: 460px;
     }
 
     .hero-city-select {
@@ -33,7 +47,7 @@
 
     .hero .search .form-select,
     .hero .search .btn-pink {
-        border-radius: 4px !important;
+        border-radius: 6px !important;
     }
 
     .meet-media,
@@ -41,6 +55,7 @@
         border-width: 4px;
     }
 
+    .banner,
     .about-banner {
         padding-top: 2.5rem !important;
         padding-bottom: 2.5rem !important;
@@ -65,8 +80,17 @@
         padding: 0 10px;
     }
 
+    .topbar-actions a {
+        font-size: 0.85rem;
+    }
+
     .main-navbar .navbar-brand {
-        font-size: 1.25rem;
+        font-size: 1.2rem;
+    }
+
+    .main-navbar .brand-logo {
+        width: 26px;
+        height: 20px;
     }
 
     .nav-search-btn {
@@ -76,13 +100,55 @@
     }
 
     .nav-login-btn {
-        font-size: 0.82rem;
-        padding-top: 0.32rem;
-        padding-bottom: 0.32rem;
+        font-size: 0.78rem;
+        padding: 0.34rem 0.75rem !important;
+        white-space: nowrap;
+    }
+
+    .hero h1 {
+        font-size: 1.95rem;
+    }
+
+    .about-platform-badge {
+        position: static;
+        width: 100%;
+        margin-top: 0.75rem;
+    }
+
+    .faq-accordion .accordion-button {
+        padding: 0.9rem 1rem !important;
+        font-size: 0.95rem;
+    }
+
+    .faq-accordion .accordion-body {
+        padding: 0.25rem 1rem 1rem !important;
+        font-size: 0.92rem;
+    }
+
+    .about-cta-banner h2,
+    .banner h1,
+    .about-banner h1 {
+        font-size: 1.75rem;
     }
 
     .w-sm-auto {
         width: 100%;
+    }
+}
+
+@media (max-width: 399.98px) {
+    .city-dropdown-btn {
+        width: 128px;
+        font-size: 0.78rem;
+    }
+
+    .main-navbar .navbar-brand span {
+        font-size: 1.08rem;
+    }
+
+    .nav-login-btn {
+        font-size: 0.72rem;
+        padding: 0.3rem 0.65rem !important;
     }
 }
 

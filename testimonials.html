@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Testimonials | WedSathi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Marcellus&display=swap"
+        rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/responsive.css" rel="stylesheet">
+    <style>
+        .testimonials-section {
+            background-color: var(--soft-tint);
+        }
+
+        .testimonial-stars {
+            color: #f4a236;
+            font-size: 0.95rem;
+        }
+
+        .testimonial-tag {
+            background-color: rgba(196, 61, 104, 0.1);
+            color: var(--secondary);
+        }
+
+        .testimonial-avatar {
+            width: 46px;
+            height: 46px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            font-size: 0.9rem;
+            letter-spacing: 0.03em;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header sticky-top">
+        <!-- Div 1: Top Utility Bar -->
+        <div class="topbar py-2">
+            <div class="container px-3 px-lg-4">
+                <div class="d-flex justify-content-between align-items-center gap-2">
+                    <div class="d-flex align-items-center gap-2 gap-md-3 gap-lg-4">
+                        <span class="topbar-tagline d-none d-md-inline">India’s Favourite Wedding Planning
+                            Platform</span>
+                        <div class="dropdown custom-dropdown-style">
+                            <button
+                                class="btn btn-light btn-sm city-dropdown-btn d-flex justify-content-between align-items-center"
+                                type="button" id="cityDropdownBtn" data-bs-toggle="dropdown" aria-expanded="false"
+                                aria-label="Select City">
+                                <span id="selectedCity" class="text-truncate">All Cities</span>
+                                <i class="bi bi-caret-down-fill ms-2"></i>
+                            </button>
+                            <ul class="dropdown-menu city-dropdown-menu shadow-sm" aria-labelledby="cityDropdownBtn">
+                                <li><a class="dropdown-item city-option active" href="#" data-city="All Cities">All
+                                        Cities</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Bihar">Bihar</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Delhi NCR">Delhi NCR</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Mumbai">Mumbai</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Bangalore">Bangalore</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Hyderabad">Hyderabad</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Chennai">Chennai</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Pune">Pune</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Kolkata">Kolkata</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Jaipur">Jaipur</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Udaipur">Udaipur</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Goa">Goa</a></li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Chandigarh">Chandigarh</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Ahmedabad">Ahmedabad</a>
+                                </li>
+                                <li><a class="dropdown-item city-option" href="#" data-city="Lucknow">Lucknow</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center gap-3 gap-md-4 topbar-actions small">
+                        <a href="#" class="d-inline-flex align-items-center gap-1 gap-sm-2" aria-label="Write A Review">
+                            <i class="bi bi-pencil-square"></i>
+                            <span class="d-none d-sm-inline">Write A Review</span>
+                        </a>
+                        <a href="#" class="d-inline-flex align-items-center gap-1 gap-sm-2" aria-label="Download App">
+                            <i class="bi bi-phone"></i>
+                            <span class="d-none d-sm-inline">Download App</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Div 2: Main Pink Navbar -->
+        <div class="main-navbar">
+            <nav class="navbar navbar-expand-lg navbar-dark py-2" aria-label="Main navigation">
+                <div class="container px-3 px-lg-4">
+                    <a class="navbar-brand d-flex align-items-center gap-2 fw-bold me-lg-4" href="index.html">
+                        <svg class="brand-logo" width="32" height="24" viewBox="0 0 40 28" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path
+                                d="M12.5 3C7.8 3 4 6.7 4 11.3C4 18.2 13.4 23.8 20 26C26.6 23.8 36 18.2 36 11.3C36 6.7 32.2 3 27.5 3C24.5 3 21.9 4.5 20 6.9C18.1 4.5 15.5 3 12.5 3Z"
+                                stroke="white" stroke-width="2.4" stroke-linejoin="round" />
+                            <path d="M13 10.5C15.5 8 18.5 10.5 20 14C21.5 10.5 24.5 8 27 10.5" stroke="white"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span>WedSathi</span>
+                    </a>
+
+                    <div class="d-flex align-items-center gap-2 order-lg-3">
+                        <a href="contact.html" class="btn nav-login-btn rounded-pill px-3 px-sm-4 fw-semibold">Plan my
+                            wedding</a>
+                        <button class="navbar-toggler border-0 ms-1" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
+                            aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    </div>
+
+                    <div class="collapse navbar-collapse order-lg-2" id="menu">
+                        <ul class="navbar-nav mx-auto gap-lg-2 gap-xl-3 py-2 py-lg-0">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                            <li class="nav-item"><a class="nav-link active" aria-current="page"
+                                    href="testimonials.html">Testimonials</a></li>
+                            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                            <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Banner -->
+        <section class="banner text-center text-white py-5">
+            <div class="container">
+                <h1 class="display-5 fw-normal mb-2">Testimonials</h1>
+                <p class="lead mb-0 opacity-90">Stories from couples and families (sample reviews)</p>
+            </div>
+        </section>
+
+        <!-- Customer Reviews Section -->
+        <section class="py-5 testimonials-section">
+            <div class="container px-3 px-lg-4">
+                <div class="text-center mx-auto section-header mb-4 mb-lg-5">
+                    <span class="section-eyebrow text-uppercase fw-bold small">Couple Stories</span>
+                    <h2 class="display-6 fw-normal mt-2 mb-2 section-heading">Customer reviews</h2>
+                    <p class="text-muted mb-0">Real-style feedback showing how WedSathi helps families coordinate
+                        venues, artists, and timelines effortlessly.</p>
+                </div>
+
+                <!-- Summary Stats -->
+                <div class="row g-3 justify-content-center mb-4 mb-lg-5">
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="bg-white rounded-4 shadow-sm p-3 text-center h-100">
+                            <div class="h4 fw-bold mb-0 stat-value">4.9/5</div>
+                            <div class="small text-muted">Average Rating</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="bg-white rounded-4 shadow-sm p-3 text-center h-100">
+                            <div class="h4 fw-bold mb-0 stat-value">500+</div>
+                            <div class="small text-muted">Weddings Assisted</div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4 col-lg-3">
+                        <div class="bg-white rounded-4 shadow-sm p-3 text-center h-100">
+                            <div class="h4 fw-bold mb-0 stat-value">14+</div>
+                            <div class="small text-muted">Cities Covered</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review Cards Grid -->
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <figure class="card border-0 rounded-4 shadow-sm h-100 lift p-4 mb-0 d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div class="testimonial-stars">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                                <span class="badge rounded-pill testimonial-tag px-3 py-2">Venues</span>
+                            </div>
+                            <blockquote class="blockquote fs-6 text-muted mb-4 flex-grow-1">
+                                “Our planner kept both families on the same page. The venue shortlist saved us weeks.”
+                            </blockquote>
+                            <figcaption class="d-flex align-items-center gap-3 pt-3 border-top">
+                                <span
+                                    class="testimonial-avatar rounded-circle d-inline-flex align-items-center justify-content-center fw-bold text-white flex-shrink-0">PA</span>
+                                <div>
+                                    <div class="fw-semibold">Priya &amp; Aman</div>
+                                    <div class="small text-muted">Jaipur Wedding</div>
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <figure class="card border-0 rounded-4 shadow-sm h-100 lift p-4 mb-0 d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div class="testimonial-stars">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                                <span class="badge rounded-pill testimonial-tag px-3 py-2">Photography</span>
+                            </div>
+                            <blockquote class="blockquote fs-6 text-muted mb-4 flex-grow-1">
+                                “The photographer understood that we wanted candid moments, not stiff poses.”
+                            </blockquote>
+                            <figcaption class="d-flex align-items-center gap-3 pt-3 border-top">
+                                <span
+                                    class="testimonial-avatar rounded-circle d-inline-flex align-items-center justify-content-center fw-bold text-white flex-shrink-0">AS</span>
+                                <div>
+                                    <div class="fw-semibold">Ananya Sinha</div>
+                                    <div class="small text-muted">Patna Wedding</div>
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <figure class="card border-0 rounded-4 shadow-sm h-100 lift p-4 mb-0 d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div class="testimonial-stars">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star"></i>
+                                </div>
+                                <span class="badge rounded-pill testimonial-tag px-3 py-2">Décor</span>
+                            </div>
+                            <blockquote class="blockquote fs-6 text-muted mb-4 flex-grow-1">
+                                “Décor matched the sketches and stayed within budget.”
+                            </blockquote>
+                            <figcaption class="d-flex align-items-center gap-3 pt-3 border-top">
+                                <span
+                                    class="testimonial-avatar rounded-circle d-inline-flex align-items-center justify-content-center fw-bold text-white flex-shrink-0">NR</span>
+                                <div>
+                                    <div class="fw-semibold">Neha &amp; Rahul</div>
+                                    <div class="small text-muted">Delhi NCR</div>
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <figure class="card border-0 rounded-4 shadow-sm h-100 lift p-4 mb-0 d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div class="testimonial-stars">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                                <span class="badge rounded-pill testimonial-tag px-3 py-2">Makeup</span>
+                            </div>
+                            <blockquote class="blockquote fs-6 text-muted mb-4 flex-grow-1">
+                                “Makeup lasted from the pheras to the vidaai.”
+                            </blockquote>
+                            <figcaption class="d-flex align-items-center gap-3 pt-3 border-top">
+                                <span
+                                    class="testimonial-avatar rounded-circle d-inline-flex align-items-center justify-content-center fw-bold text-white flex-shrink-0">RS</span>
+                                <div>
+                                    <div class="fw-semibold">Ritika Sharma</div>
+                                    <div class="small text-muted">Lucknow Wedding</div>
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <figure class="card border-0 rounded-4 shadow-sm h-100 lift p-4 mb-0 d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div class="testimonial-stars">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star"></i>
+                                </div>
+                                <span class="badge rounded-pill testimonial-tag px-3 py-2">Planning</span>
+                            </div>
+                            <blockquote class="blockquote fs-6 text-muted mb-4 flex-grow-1">
+                                “Clear quotes and quick replies, even late in the evening.”
+                            </blockquote>
+                            <figcaption class="d-flex align-items-center gap-3 pt-3 border-top">
+                                <span
+                                    class="testimonial-avatar rounded-circle d-inline-flex align-items-center justify-content-center fw-bold text-white flex-shrink-0">SK</span>
+                                <div>
+                                    <div class="fw-semibold">Sameer Khan</div>
+                                    <div class="small text-muted">Mumbai Wedding</div>
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <figure class="card border-0 rounded-4 shadow-sm h-100 lift p-4 mb-0 d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div class="testimonial-stars">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                                <span class="badge rounded-pill testimonial-tag px-3 py-2">Destination</span>
+                            </div>
+                            <blockquote class="blockquote fs-6 text-muted mb-4 flex-grow-1">
+                                “We planned from another city and never felt out of the loop.”
+                            </blockquote>
+                            <figcaption class="d-flex align-items-center gap-3 pt-3 border-top">
+                                <span
+                                    class="testimonial-avatar rounded-circle d-inline-flex align-items-center justify-content-center fw-bold text-white flex-shrink-0">KV</span>
+                                <div>
+                                    <div class="fw-semibold">Kavya Verma</div>
+                                    <div class="small text-muted">Udaipur Wedding</div>
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call To Action Section -->
+        <section class="py-5 about-cta-section">
+            <div class="container px-3 px-lg-4">
+                <div class="about-cta-banner rounded-4 p-4 p-md-5 text-white text-center shadow-lg">
+                    <span class="cta-pill badge rounded-pill px-3 py-2 mb-3 text-uppercase fw-semibold">Start Your
+                        Journey</span>
+                    <h2 class="display-6 fw-normal mb-3">Tell us your date. We’ll help with the rest.</h2>
+                    <p class="lead col-md-10 col-lg-8 col-xl-7 mx-auto mb-4 text-white text-opacity-75">Share your city,
+                        budget, and guest count—and let our trusted wedding partners bring your celebration to life.</p>
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                        <a class="btn btn-cta-light rounded-pill px-4 py-2 fw-semibold w-100 w-sm-auto"
+                            href="contact.html">Send an
+                            enquiry</a>
+                        <a class="btn btn-outline-light rounded-pill px-4 py-2 fw-semibold w-100 w-sm-auto"
+                            href="about.html#services-section">Explore Services</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-5 site-footer">
+        <div class="container px-3 px-lg-4">
+            <div class="row g-4 pb-4 border-bottom border-light border-opacity-25">
+                <div class="col-md-6">
+                    <a class="d-inline-flex align-items-center gap-2 text-white text-decoration-none fw-bold fs-4"
+                        href="index.html">
+                        <svg class="brand-logo" width="32" height="24" viewBox="0 0 40 28" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path
+                                d="M12.5 3C7.8 3 4 6.7 4 11.3C4 18.2 13.4 23.8 20 26C26.6 23.8 36 18.2 36 11.3C36 6.7 32.2 3 27.5 3C24.5 3 21.9 4.5 20 6.9C18.1 4.5 15.5 3 12.5 3Z"
+                                stroke="white" stroke-width="2.4" stroke-linejoin="round" />
+                            <path d="M13 10.5C15.5 8 18.5 10.5 20 14C21.5 10.5 24.5 8 27 10.5" stroke="white"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span>WedSathi</span>
+                    </a>
+                    <p class="mt-2 mb-0 opacity-75">Venues, vendors and planning help in one place.</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h5 class="h6 text-uppercase fw-bold mb-3">Explore</h5>
+                    <ul class="list-unstyled d-grid gap-2 mb-0">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h5 class="h6 text-uppercase fw-bold mb-3">Reach us</h5>
+                    <p class="mb-0 opacity-75">hello@wedsathi.example<br>+91 00000 00000</p>
+                </div>
+            </div>
+            <p class="small mb-0 pt-3 opacity-75">© 2026 WedSathi</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
