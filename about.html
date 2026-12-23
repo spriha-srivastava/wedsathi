@@ -11,6 +11,246 @@
         rel="stylesheet">
     <link href="css/style.css" rel="stylesheet">
     <link href="css/responsive.css" rel="stylesheet">
+    <style>
+        /* Who We Are & Built for Indian Weddings */
+        .about-media {
+            border: 6px solid var(--soft);
+            background-color: var(--soft);
+        }
+
+        .about-media img {
+            object-position: center;
+            transition: transform 0.35s ease;
+        }
+
+        .about-media:hover img {
+            transform: scale(1.03);
+        }
+
+        .about-subtitle {
+            font-family: 'Manrope', sans-serif;
+            color: var(--primary);
+        }
+
+        .about-mini-card {
+            background-color: var(--soft);
+            border: 1px solid rgba(231, 46, 119, 0.12);
+        }
+
+        .about-mini-card i {
+            color: var(--pink);
+        }
+
+        .meet-section {
+            background-color: var(--soft);
+        }
+
+        .meet-header {
+            max-width: 640px;
+        }
+
+        .meet-eyebrow {
+            color: var(--pink);
+            letter-spacing: 0.12em;
+        }
+
+        .about-pillar-card {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .about-pillar-card:hover {
+            transform: translateY(-4px);
+        }
+
+        /* 1. About Platform Intro */
+        .about-platform-section {
+            background-color: #fff;
+        }
+
+        .about-platform-badge {
+            position: absolute;
+            left: 1rem;
+            bottom: 1rem;
+            background-color: rgba(255, 255, 255, 0.96);
+            border: 1px solid rgba(196, 61, 104, 0.16);
+        }
+
+        .about-platform-badge .badge-dot {
+            width: 36px;
+            height: 36px;
+            background-color: rgba(196, 61, 104, 0.12);
+            color: var(--secondary);
+        }
+
+        .x-small {
+            font-size: 0.78rem;
+        }
+
+        .stat-pill {
+            background-color: var(--soft-tint);
+            border: 1px solid rgba(41, 35, 51, 0.08);
+        }
+
+        /* 2. Our Wedding Services */
+        .services-section {
+            background-color: var(--soft-tint);
+        }
+
+        .service-card {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 14px 30px rgba(41, 35, 51, 0.12) !important;
+        }
+
+        .service-card-media {
+            background-color: var(--soft);
+        }
+
+        .service-card-media img {
+            transition: transform 0.4s ease;
+        }
+
+        .service-card:hover .service-card-media img {
+            transform: scale(1.06);
+        }
+
+        .service-card h3 {
+            color: var(--primary);
+        }
+
+        .btn-service-explore {
+            background-color: rgba(196, 61, 104, 0.1);
+            color: var(--secondary);
+            border: 1px solid rgba(196, 61, 104, 0.28);
+            font-size: 0.88rem;
+            transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .btn-service-explore:hover,
+        .btn-service-explore:focus {
+            background-color: var(--secondary);
+            border-color: var(--secondary);
+            color: #fff;
+        }
+
+        /* 3. How WedSathi Works */
+        .how-works-section {
+            background-color: #fff;
+        }
+
+        .step-card {
+            background-color: var(--soft-tint);
+            border: 1px solid rgba(41, 35, 51, 0.07) !important;
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+
+        .step-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(196, 61, 104, 0.3) !important;
+            box-shadow: 0 12px 26px rgba(41, 35, 51, 0.1) !important;
+        }
+
+        .step-number {
+            background-color: var(--primary);
+            color: #fff;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+        }
+
+        .step-icon-wrap {
+            width: 42px;
+            height: 42px;
+            background-color: rgba(196, 61, 104, 0.12);
+            color: var(--secondary);
+            font-size: 1.15rem;
+        }
+
+        /* 4. Why Choose WedSathi */
+        .why-choose-section {
+            background-color: var(--primary);
+            color: #fff;
+        }
+
+        .why-choose-section .section-heading {
+            color: #fff;
+        }
+
+        .why-choose-section .section-header .text-muted {
+            color: rgba(255, 255, 255, 0.78) !important;
+        }
+
+        .why-card {
+            background-color: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.1) !important;
+            color: #fff;
+            transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .why-card:hover {
+            transform: translateY(-5px);
+            background-color: rgba(255, 255, 255, 0.1);
+            border-color: rgba(196, 61, 104, 0.65) !important;
+        }
+
+        .why-card .text-muted {
+            color: rgba(255, 255, 255, 0.76) !important;
+        }
+
+        .why-icon-box {
+            width: 48px;
+            height: 48px;
+            background-color: var(--secondary);
+            color: #fff;
+            font-size: 1.25rem;
+        }
+
+        /* 5. Wedding Inspiration Gallery */
+        .inspiration-section {
+            background-color: var(--soft-tint);
+        }
+
+        .gallery-card {
+            background-color: var(--primary);
+            cursor: pointer;
+        }
+
+        .gallery-card img {
+            transition: transform 0.45s ease;
+        }
+
+        .gallery-card:hover img {
+            transform: scale(1.07);
+        }
+
+        .gallery-caption {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(41, 35, 51, 0.72) 0%, rgba(41, 35, 51, 0.1) 50%, transparent 100%);
+        }
+
+        .gallery-tag {
+            background-color: rgba(196, 61, 104, 0.92);
+            color: #fff;
+            font-weight: 600;
+            padding: 0.45rem 0.85rem;
+            font-size: 0.8rem;
+        }
+
+        /* Scroll Reveal Animation */
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.55s ease, transform 0.55s ease;
+        }
+
+        .reveal-on-scroll.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
 </head>
 
 <body>
@@ -384,14 +624,15 @@
                     <div class="col-md-6 col-lg-4 reveal-on-scroll">
                         <article class="card service-card border-0 rounded-4 shadow-sm h-100 overflow-hidden">
                             <div class="service-card-media ratio ratio-16x9 overflow-hidden">
-                                <img src="images/service-catering.jpg" alt="Wedding Catering and Food Services"
+                                <img src="https://i.pinimg.com/736x/b7/66/5b/b7665b34540d1c5416afdf7277bf2d68.jpg"
+                                    alt="Wedding Catering and Food Services"
                                     class="img-fluid w-100 h-100 object-fit-cover" loading="lazy">
                             </div>
                             <div class="card-body p-4 d-flex flex-column">
                                 <h3 class="h5 mb-2">Catering &amp; Food Services</h3>
                                 <p class="text-muted small mb-4 flex-grow-1">Delight your guests with regional Indian
                                     feasts, live chaat counters, mithai bars, and curated multi-cuisine menus.</p>
-                                <a href="https://i.pinimg.com/736x/b7/66/5b/b7665b34540d1c5416afdf7277bf2d68.jpg"
+                                <a href="contact.html"
                                     class="btn btn-service-explore rounded-pill px-4 align-self-start fw-semibold">
                                     Explore <i class="bi bi-arrow-right ms-1"></i>
                                 </a>

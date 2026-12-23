@@ -11,6 +11,113 @@
         rel="stylesheet">
     <link href="css/style.css" rel="stylesheet">
     <link href="css/responsive.css" rel="stylesheet">
+    <style>
+        /* Navbar Search & Modal */
+        .nav-search-btn {
+            width: 36px;
+            height: 36px;
+            background-color: var(--deep);
+            color: #fff;
+            border: none;
+            padding: 0;
+            font-size: 0.95rem;
+            transition: background-color 0.2s ease;
+        }
+
+        .nav-search-btn:hover,
+        .nav-search-btn:focus {
+            background-color: var(--plum);
+            color: #fff;
+        }
+
+        #searchModal .form-control:focus,
+        #searchModal .btn-close:focus {
+            border-color: var(--pink);
+            box-shadow: 0 0 0 0.2rem rgba(231, 46, 119, 0.2);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: clamp(480px, 72vh, 680px);
+            background-color: var(--plum);
+        }
+
+        .hero-bg-img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 30%;
+            z-index: 0;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom,
+                    rgba(34, 10, 22, 0.18) 0%,
+                    rgba(34, 10, 22, 0.45) 55%,
+                    rgba(24, 6, 15, 0.82) 100%);
+            z-index: 1;
+        }
+
+        .hero h1 {
+            text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+        }
+
+        .hero .search .form-select {
+            font-size: 0.98rem;
+            padding-top: 0.78rem;
+            padding-bottom: 0.78rem;
+            color: var(--primary);
+        }
+
+        .hero .search .form-select:focus {
+            box-shadow: none;
+        }
+
+        .hero-city-select {
+            border-left: 1px solid #e5e5e5 !important;
+        }
+
+        .hero-popular {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .hero-popular a {
+            color: #fff;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .hero-popular a:hover {
+            color: var(--soft);
+        }
+
+        /* Meet WedSathi Section */
+        .meet-section {
+            background-color: var(--soft);
+        }
+
+        .meet-header {
+            max-width: 640px;
+        }
+
+        .meet-eyebrow {
+            color: var(--pink);
+            letter-spacing: 0.12em;
+        }
+
+        .meet-media {
+            border: 6px solid #fff;
+        }
+
+        .meet-points i {
+            color: var(--pink);
+            font-size: 1.05rem;
+        }
+    </style>
 </head>
 
 <body>

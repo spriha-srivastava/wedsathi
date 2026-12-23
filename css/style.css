@@ -24,7 +24,7 @@ a {
     color: var(--deep);
 }
 
-/* Top Utility Bar (Div 1) */
+/* Top Utility Bar */
 .topbar {
     background-color: var(--deep);
     color: #fff;
@@ -99,7 +99,7 @@ a {
     color: #fff;
 }
 
-/* Main Pink Navbar (Div 2) */
+/* Main Navbar */
 .main-navbar {
     background-color: var(--pink);
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
@@ -129,36 +129,6 @@ a {
     position: relative;
 }
 
-@media (min-width: 992px) {
-    .main-navbar .nav-link.active::after {
-        content: "";
-        position: absolute;
-        left: 0.65rem;
-        right: 0.65rem;
-        bottom: 0.15rem;
-        height: 2px;
-        background-color: #fff;
-        border-radius: 2px;
-    }
-}
-
-.nav-search-btn {
-    width: 36px;
-    height: 36px;
-    background-color: var(--deep);
-    color: #fff;
-    border: none;
-    padding: 0;
-    font-size: 0.95rem;
-    transition: background-color 0.2s ease;
-}
-
-.nav-search-btn:hover,
-.nav-search-btn:focus {
-    background-color: var(--plum);
-    color: #fff;
-}
-
 .nav-login-btn {
     background-color: var(--deep);
     color: #fff;
@@ -176,78 +146,7 @@ a {
     color: #fff;
 }
 
-.btn-deep {
-    background: var(--deep);
-    color: #fff;
-    border-color: var(--deep);
-}
-
-.btn-deep:hover,
-.btn-deep:focus,
-.btn-deep:active {
-    background: var(--plum);
-    border-color: var(--plum);
-    color: #fff;
-}
-
-#searchModal .form-control:focus {
-    border-color: var(--pink);
-    box-shadow: 0 0 0 0.2rem rgba(231, 46, 119, 0.2);
-}
-
-#searchModal .btn-close:focus {
-    box-shadow: 0 0 0 0.2rem rgba(231, 46, 119, 0.2);
-}
-
-/* Hero Section (1600x1240 responsive cover) */
-.hero {
-    min-height: clamp(480px, 72vh, 680px);
-    background-color: var(--plum);
-}
-
-.hero-bg-img {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center 30%;
-    z-index: 0;
-}
-
-.hero-overlay {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(to bottom,
-            rgba(34, 10, 22, 0.18) 0%,
-            rgba(34, 10, 22, 0.45) 55%,
-            rgba(24, 6, 15, 0.82) 100%);
-    z-index: 1;
-}
-
-.hero h1 {
-    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
-}
-
-.hero .lead {
-    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45);
-}
-
-.hero .search .form-select {
-    font-size: 0.98rem;
-    padding-top: 0.78rem;
-    padding-bottom: 0.78rem;
-    color: var(--primary);
-}
-
-.hero .search .form-select:focus {
-    box-shadow: none;
-}
-
-.hero-city-select {
-    border-left: 1px solid #e5e5e5 !important;
-}
-
+/* Shared Buttons & Utilities */
 .btn-pink {
     background-color: var(--pink);
     border-color: var(--pink);
@@ -263,51 +162,18 @@ a {
     color: #fff;
 }
 
-.hero-popular {
-    color: rgba(255, 255, 255, 0.9);
-}
-
-.hero-popular a {
+.btn-deep {
+    background: var(--deep);
     color: #fff;
-    text-decoration: underline;
-    text-underline-offset: 3px;
+    border-color: var(--deep);
 }
 
-.hero-popular a:hover {
-    color: var(--soft);
-}
-
-/* Meet WedSathi Section */
-.meet-section {
-    background-color: var(--soft);
-}
-
-.meet-header,
-.section-header {
-    max-width: 640px;
-}
-
-.meet-eyebrow {
-    color: var(--pink);
-    letter-spacing: 0.12em;
-}
-
-.section-eyebrow {
-    color: var(--secondary);
-    letter-spacing: 0.12em;
-}
-
-.section-heading {
-    color: var(--primary);
-}
-
-.meet-media {
-    border: 6px solid #fff;
-}
-
-.meet-points i {
-    color: var(--pink);
-    font-size: 1.05rem;
+.btn-deep:hover,
+.btn-deep:focus,
+.btn-deep:active {
+    background: var(--plum);
+    border-color: var(--plum);
+    color: #fff;
 }
 
 .btn-outline-deep {
@@ -325,56 +191,6 @@ a {
     color: #fff;
 }
 
-/* About Page - Existing Sections */
-.about-banner {
-    background: linear-gradient(115deg, #a61e55 0%, var(--deep) 40%, var(--pink) 100%);
-}
-
-.about-media {
-    border: 6px solid var(--soft);
-    background-color: var(--soft);
-}
-
-.about-media img {
-    object-position: center;
-    transition: transform 0.35s ease;
-}
-
-.about-media:hover img {
-    transform: scale(1.03);
-}
-
-.about-subtitle {
-    font-family: 'Manrope', sans-serif;
-    color: var(--primary);
-}
-
-.about-mini-card {
-    background-color: var(--soft);
-    border: 1px solid rgba(231, 46, 119, 0.12);
-}
-
-.about-mini-card i {
-    color: var(--pink);
-}
-
-.about-icon-circle {
-    width: 48px;
-    height: 48px;
-    background-color: var(--soft);
-    color: var(--pink);
-    font-size: 1.35rem;
-}
-
-.about-pillar-card {
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.about-pillar-card:hover {
-    transform: translateY(-4px);
-}
-
-/* About Page - Expanded Sections (#292333 & #c43d68 Theme) */
 .btn-secondary-theme {
     background-color: var(--secondary);
     border-color: var(--secondary);
@@ -406,188 +222,52 @@ a {
     color: #fff;
 }
 
-/* 1. About Platform Intro */
-.about-platform-section {
-    background-color: #fff;
+.text-pink {
+    color: var(--pink) !important;
 }
 
-.about-platform-badge {
-    position: absolute;
-    left: 1rem;
-    bottom: 1rem;
-    background-color: rgba(255, 255, 255, 0.96);
-    border: 1px solid rgba(196, 61, 104, 0.16);
+/* Shared Section Typography, Banners & Cards */
+.banner,
+.cta,
+.about-banner {
+    background: linear-gradient(115deg, #a61e55 0%, var(--deep) 40%, var(--pink) 100%);
 }
 
-.about-platform-badge .badge-dot {
-    width: 36px;
-    height: 36px;
-    background-color: rgba(196, 61, 104, 0.12);
+.section-header {
+    max-width: 640px;
+}
+
+.section-eyebrow {
     color: var(--secondary);
+    letter-spacing: 0.12em;
 }
 
-.x-small {
-    font-size: 0.78rem;
+.section-heading {
+    color: var(--primary);
 }
 
-.stat-pill {
-    background-color: var(--soft-tint);
-    border: 1px solid rgba(41, 35, 51, 0.08);
+.about-icon-circle {
+    width: 48px;
+    height: 48px;
+    background-color: var(--soft);
+    color: var(--pink);
+    font-size: 1.35rem;
 }
 
 .stat-value {
     color: var(--secondary);
 }
 
-/* 2. Our Wedding Services */
-.services-section {
-    background-color: var(--soft-tint);
+.lift {
+    transition: transform 0.25s, box-shadow 0.25s;
 }
 
-.service-card {
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.service-card:hover {
+.lift:hover {
     transform: translateY(-6px);
-    box-shadow: 0 14px 30px rgba(41, 35, 51, 0.12) !important;
+    box-shadow: 0 12px 24px rgba(180, 36, 93, 0.18);
 }
 
-.service-card-media {
-    background-color: var(--soft);
-}
-
-.service-card-media img {
-    transition: transform 0.4s ease;
-}
-
-.service-card:hover .service-card-media img {
-    transform: scale(1.06);
-}
-
-.service-card h3 {
-    color: var(--primary);
-}
-
-.btn-service-explore {
-    background-color: rgba(196, 61, 104, 0.1);
-    color: var(--secondary);
-    border: 1px solid rgba(196, 61, 104, 0.28);
-    font-size: 0.88rem;
-    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
-}
-
-.btn-service-explore:hover,
-.btn-service-explore:focus {
-    background-color: var(--secondary);
-    border-color: var(--secondary);
-    color: #fff;
-}
-
-/* 3. How WedSathi Works */
-.how-works-section {
-    background-color: #fff;
-}
-
-.step-card {
-    background-color: var(--soft-tint);
-    border: 1px solid rgba(41, 35, 51, 0.07) !important;
-    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-}
-
-.step-card:hover {
-    transform: translateY(-5px);
-    border-color: rgba(196, 61, 104, 0.3) !important;
-    box-shadow: 0 12px 26px rgba(41, 35, 51, 0.1) !important;
-}
-
-.step-number {
-    background-color: var(--primary);
-    color: #fff;
-    font-weight: 600;
-    letter-spacing: 0.04em;
-}
-
-.step-icon-wrap {
-    width: 42px;
-    height: 42px;
-    background-color: rgba(196, 61, 104, 0.12);
-    color: var(--secondary);
-    font-size: 1.15rem;
-}
-
-/* 4. Why Choose WedSathi */
-.why-choose-section {
-    background-color: var(--primary);
-    color: #fff;
-}
-
-.why-choose-section .section-heading {
-    color: #fff;
-}
-
-.why-choose-section .section-header .text-muted {
-    color: rgba(255, 255, 255, 0.78) !important;
-}
-
-.why-card {
-    background-color: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(255, 255, 255, 0.1) !important;
-    color: #fff;
-    transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
-}
-
-.why-card:hover {
-    transform: translateY(-5px);
-    background-color: rgba(255, 255, 255, 0.1);
-    border-color: rgba(196, 61, 104, 0.65) !important;
-}
-
-.why-card .text-muted {
-    color: rgba(255, 255, 255, 0.76) !important;
-}
-
-.why-icon-box {
-    width: 48px;
-    height: 48px;
-    background-color: var(--secondary);
-    color: #fff;
-    font-size: 1.25rem;
-}
-
-/* 5. Wedding Inspiration Gallery */
-.inspiration-section {
-    background-color: var(--soft-tint);
-}
-
-.gallery-card {
-    background-color: var(--primary);
-    cursor: pointer;
-}
-
-.gallery-card img {
-    transition: transform 0.45s ease;
-}
-
-.gallery-card:hover img {
-    transform: scale(1.07);
-}
-
-.gallery-caption {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(to top, rgba(41, 35, 51, 0.72) 0%, rgba(41, 35, 51, 0.1) 50%, transparent 100%);
-}
-
-.gallery-tag {
-    background-color: rgba(196, 61, 104, 0.92);
-    color: #fff;
-    font-weight: 600;
-    padding: 0.45rem 0.85rem;
-    font-size: 0.8rem;
-}
-
-/* 6. Call To Action Section */
+/* Shared Call To Action Banner */
 .about-cta-section {
     background-color: #fff;
 }
@@ -616,50 +296,7 @@ a {
     transform: translateY(-1px);
 }
 
-/* Scroll Reveal Animation */
-.reveal-on-scroll {
-    opacity: 0;
-    transform: translateY(18px);
-    transition: opacity 0.55s ease, transform 0.55s ease;
-}
-
-.reveal-on-scroll.is-visible {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-/* FAQ Section */
-.faq-section {
-    background-color: var(--soft-tint);
-}
-
-.faq-accordion .accordion-button {
-    color: var(--primary);
-    background-color: #fff;
-}
-
-/* Contact & Shared Utilities */
-.text-pink {
-    color: var(--pink) !important;
-}
-
-.contact-info-card {
-    background-color: var(--soft);
-}
-
-.contact-icon-badge {
-    width: 38px;
-    height: 38px;
-    background-color: #fff;
-    box-shadow: 0 2px 6px rgba(180, 36, 93, 0.08);
-    font-size: 1rem;
-}
-
-.contact-form-card .form-control:focus {
-    border-color: var(--pink);
-    box-shadow: 0 0 0 0.2rem rgba(231, 46, 119, 0.18);
-}
-
+/* Shared Footer */
 footer {
     background: var(--plum);
     color: #fff;
@@ -676,32 +313,4 @@ footer a:focus {
     color: #fff;
     text-decoration: underline;
     text-underline-offset: 3px;
-}
-
-.article {
-    display: none;
-}
-
-.article.show-post {
-    display: block;
-}
-
-.banner,
-.cta {
-    background: linear-gradient(115deg, #a61e55 0%, var(--deep) 40%, var(--pink) 100%);
-}
-
-.lift {
-    transition: transform .25s, box-shadow .25s;
-}
-
-.lift:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 12px 24px rgba(180, 36, 93, .18);
-}
-
-.map {
-    height: 260px;
-    background: var(--soft);
-    border: 2px dashed var(--pink);
 }

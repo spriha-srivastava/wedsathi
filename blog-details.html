@@ -46,6 +46,14 @@
             border-left: 4px solid var(--secondary);
         }
 
+        .blog-callout-title {
+            color: var(--primary);
+        }
+
+        .blog-callout-title i {
+            color: var(--secondary);
+        }
+
         .blog-back-link {
             color: var(--primary);
             text-decoration: none;
@@ -90,27 +98,12 @@
             border-color: var(--secondary);
             color: #fff;
         }
-
-        @media (prefers-reduced-motion: reduce) {
-
-            .blog-back-link,
-            .blog-card,
-            .blog-card-media img,
-            .blog-read-btn {
-                transition: none;
-            }
-
-            .blog-card:hover,
-            .blog-card:hover .blog-card-media img {
-                transform: none;
-            }
-        }
     </style>
 </head>
 
 <body>
     <header class="site-header sticky-top">
-        <!-- Div 1: Top Utility Bar -->
+
         <div class="topbar py-2">
             <div class="container px-3 px-lg-4">
                 <div class="d-flex justify-content-between align-items-center gap-2">
@@ -165,7 +158,7 @@
             </div>
         </div>
 
-        <!-- Div 2: Main Pink Navbar -->
+
         <div class="main-navbar">
             <nav class="navbar navbar-expand-lg navbar-dark py-2" aria-label="Main navigation">
                 <div class="container px-3 px-lg-4">
@@ -296,8 +289,7 @@
                                 </ul>
 
                                 <div class="blog-callout rounded-3 p-4 my-4">
-                                    <div class="fw-bold mb-1" style="color: var(--primary);"><i
-                                            class="bi bi-lightbulb me-2" style="color: var(--secondary);"></i>WedSathi
+                                    <div class="fw-bold mb-1"><i class="bi bi-lightbulb me-2 "></i>WedSathi
                                         Planner Tip</div>
                                     <p class="mb-0 small">Keep all vendor quotes, advance receipts, and function timings
                                         in one shared folder accessible to one coordinator from each family so everyone

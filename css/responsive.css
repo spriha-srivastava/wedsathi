@@ -1,3 +1,22 @@
+@media (min-width: 992px) {
+    .main-navbar .nav-link.active::after {
+        content: "";
+        position: absolute;
+        left: 0.65rem;
+        right: 0.65rem;
+        bottom: 0.15rem;
+        height: 2px;
+        background-color: #fff;
+        border-radius: 2px;
+    }
+}
+
+@media (min-width: 576px) {
+    .w-sm-auto {
+        width: auto !important;
+    }
+}
+
 @media (max-width: 991.98px) {
     .main-navbar .navbar-collapse {
         margin-top: 0.65rem;
@@ -22,7 +41,9 @@
     .inspiration-section,
     .testimonials-section,
     .faq-section,
-    .contact-section {
+    .contact-section,
+    .blog-section,
+    .blog-details-section {
         padding-top: 3rem !important;
         padding-bottom: 3rem !important;
     }
@@ -152,13 +173,8 @@
     }
 }
 
-@media (min-width: 576px) {
-    .w-sm-auto {
-        width: auto !important;
-    }
-}
-
 @media (prefers-reduced-motion: reduce) {
+
     .topbar a,
     .main-navbar .nav-link,
     .nav-search-btn,
@@ -177,6 +193,11 @@
     .why-card,
     .gallery-card img,
     .reveal-on-scroll,
+    .blog-filter-btn,
+    .blog-card,
+    .blog-card-media img,
+    .blog-read-btn,
+    .blog-back-link,
     .lift,
     footer a {
         transition: none;
@@ -194,6 +215,8 @@
     .step-card:hover,
     .why-card:hover,
     .gallery-card:hover img,
+    .blog-card:hover,
+    .blog-card:hover .blog-card-media img,
     .btn-secondary-theme:hover,
     .btn-cta-light:hover,
     .lift:hover {
